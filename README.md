@@ -40,3 +40,5 @@ HTML, CSS, JavaScript-ээр хийсэн шатрын академийн вэб
 | `holboo-barih/Nanjilmaa.js` | Нээлттэй эсэх, хуулах товч, зурвасын форм |
 
 Ажиллуулах: Нүүр хэсэг JSON уншдаг тул вэб серверээр нээнэ (`python -m http.server 8000`, дараа нь `http://localhost:8000/`). Бусад хуудсыг шууд файлаар нээж болно.
+
+Сайт: https://mcf-chess.github.io/ncd-chess-academy-site/
