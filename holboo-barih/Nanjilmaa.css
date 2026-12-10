@@ -1,0 +1,571 @@
+.contact-page {
+  --green: #2f4a3a;
+  --green-dark: #1f3328;
+  --gold: #d4a937;
+  --gold-light: #e8c25f;
+  --brown: #98742f;
+  --bg: #f5f3ee;
+  --line: #ddd9cc;
+  --text: #26332b;
+  --muted: #6b746d;
+  --error: #b3261e;
+
+  min-height: 100vh;
+  padding: 0 16px 60px;
+  background: var(--bg);
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  box-sizing: border-box;
+}
+
+.contact-page *,
+.contact-page *::before,
+.contact-page *::after {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.contact-page :is(h1, h2, h3, h4, p) {
+  margin: 0;
+}
+
+/* Баннер */
+.contact-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 44px 48px 84px;
+  color: #fff;
+  background: var(--green-dark);
+  border-radius: 0 0 28px 28px;
+  overflow: hidden;
+}
+
+.contact-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background: repeating-conic-gradient(rgba(255,255,255,0.07) 0% 25%, transparent 0% 50%) 0 0 / 56px 56px;
+  -webkit-mask-image: linear-gradient(to left, #000 20%, transparent);
+          mask-image: linear-gradient(to left, #000 20%, transparent);
+}
+
+.contact-hero-text {
+  position: relative;
+  max-width: 560px;
+}
+
+.contact-eyebrow {
+  margin-bottom: 6px;
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-page .page-title {
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.contact-intro {
+  font-size: 15px;
+  line-height: 1.7;
+  opacity: 0.88;
+}
+
+.contact-hero-board {
+  position: relative;
+  flex-shrink: 0;
+  width: 200px;
+  height: 140px;
+}
+
+.contact-hero-board .piece {
+  position: absolute;
+  color: var(--gold-light);
+  line-height: 1;
+  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.piece.p1 { font-size: 110px; right: 40px; bottom: -6px; }
+.piece.p2 { font-size: 56px;  right: 0;    top: 0;  opacity: 0.55; }
+.piece.p3 { font-size: 48px;  right: 150px; top: 10px; opacity: 0.35; }
+
+/* Үндсэн карт */
+.contact-main {
+  position: relative;
+  max-width: 1040px;
+  margin: -48px auto 0;
+  padding: 32px 40px 40px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(31, 51, 40, 0.15);
+}
+
+/* Түргэн холбоо  */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.contact-card {
+  padding: 20px 16px;
+  text-align: center;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: #fbfaf7;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.2s;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  border-color: #b9b49f;
+  box-shadow: 0 12px 28px rgba(31, 51, 40, 0.15);
+}
+
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  color: var(--green-dark);
+  font-size: 20px;
+  box-shadow: 0 4px 10px rgba(212, 169, 55, 0.4);
+}
+
+.contact-card h3 {
+  margin-bottom: 4px;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.contact-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contact-card a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+/*  5 Салбарын хэсэг  */
+.branch-section {
+  margin-bottom: 34px;
+}
+
+.branch-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.branch-nav-btn {
+  padding: 10px 18px;
+  border: 1.5px solid var(--line);
+  border-radius: 24px;
+  background: #fbfaf7;
+  color: var(--green-dark);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.branch-nav-btn:hover,
+.branch-nav-btn.active {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(31, 51, 40, 0.2);
+}
+
+.branch-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.branch-mini-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: #fbfaf7;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
+}
+
+.branch-mini-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(31, 51, 40, 0.12);
+}
+
+.branch-mini-card h4 {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--green-dark);
+}
+
+.branch-mini-card p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+
+.branch-mini-hours {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--brown);
+  margin-bottom: 10px;
+}
+
+.branch-open-link {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+/*  Салбарын тусдаа хуудас  */
+.single-branch-view {
+  animation: fadeSlide 0.25s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  padding: 8px 16px;
+  border: 1px solid rgba(232, 194, 95, 0.55);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--gold-light);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.back-btn:hover {
+  background: rgba(232, 194, 95, 0.2);
+}
+
+.branch-status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.branch-status.open {
+  background: #e1f3e8;
+  color: #1b6b3a;
+}
+
+.branch-status.closed {
+  background: #fbe9e7;
+  color: #b3261e;
+}
+
+.branch-page-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.branch-info-box {
+  padding: 22px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: #fbfaf7;
+}
+
+.branch-detail-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.branch-meta-item {
+  padding: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.branch-meta-item.full {
+  grid-column: 1 / -1;
+}
+
+.branch-meta-item span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 3px;
+}
+
+.branch-meta-item strong {
+  color: var(--text);
+}
+
+.branch-large-map {
+  height: 100%;
+  min-height: 290px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.branch-large-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/*  Форм + хажуу тал  */
+.contact-body {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.contact-head {
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--bg);
+}
+
+.contact-head h2 {
+  margin-bottom: 4px;
+  color: var(--green);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.contact-head p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact-form {
+  padding: 24px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: #fbfaf7;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-field label {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-field :is(input, select, textarea) {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-field :is(input, select, textarea):focus {
+  outline: none;
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(47, 74, 58, 0.15);
+}
+
+.form-field.invalid :is(input, textarea) {
+  border-color: var(--error);
+}
+
+.form-error {
+  color: var(--error);
+  font-size: 12px;
+}
+
+.form-submit {
+  padding: 12px 32px;
+  border: 0;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  color: var(--green-dark);
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(212, 169, 55, 0.4);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.form-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(212, 169, 55, 0.45);
+}
+
+.form-status {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-status.ok   { color: var(--green); }
+.form-status.fail { color: var(--error); }
+
+/*  Хажуу тал  */
+.contact-side {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-photo {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 240px;
+  border-radius: 14px;
+  overflow: hidden;
+  background:
+    repeating-conic-gradient(rgba(255,255,255,0.06) 0% 25%, transparent 0% 50%) 0 0 / 48px 48px,
+    linear-gradient(135deg, var(--green-dark), var(--green));
+}
+
+.contact-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(31, 51, 40, 0.88) 0%, transparent 65%);
+}
+
+.contact-photo-text {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+  color: #fff;
+}
+
+.contact-photo-text p {
+  margin-top: 8px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.contact-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  color: var(--green-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.contact-map {
+  height: 220px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--line);
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/*  Таблет  */
+@media (max-width: 1000px) {
+  .contact-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .branch-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .branch-page-grid,
+  .contact-body  { grid-template-columns: 1fr; }
+}
+
+/*  Гар утас  */
+@media (max-width: 640px) {
+  .contact-hero {
+    padding: 28px 20px 72px;
+    border-radius: 0 0 20px 20px;
+  }
+  .contact-hero-board { display: none; }
+  .contact-page .page-title { font-size: 25px; }
+  .contact-main { padding: 24px 16px 28px; }
+  .contact-cards,
+  .branch-summary-grid,
+  .branch-detail-list,
+  .form-row { grid-template-columns: 1fr; }
+}

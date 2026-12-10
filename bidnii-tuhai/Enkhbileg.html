@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NCD Chess Academy-ийн түүх, 10 жилийн аялал.">
+    <title>Бидний замнал | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Enkhbileg.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="container about-page">
+        <h1 class="page-title">Бидний замнал</h1>
+
+        <nav class="about-subnav" aria-label="Бидний тухай хэсгүүд">
+            <ul>
+                <li><a href="Enkhbileg.html" aria-current="page">Бидний замнал</a></li>
+                <li><a href="Enkhbileg-amjilt.html">Амжилтын эзэд</a></li>
+                <li><a href="Enkhbileg-ertunts.html">Шатрын ертөнц</a></li>
+                <li><a href="Enkhbileg-bolovsrol.html">Шатрын боловсрол</a></li>
+                <li><a href="Enkhbileg-une-tsen.html">Шатрын үнэ цэн</a></li>
+            </ul>
+        </nav>
+
+        <!-- БИДНИЙ ТҮҮХ: текст + уян зураг -->
+        <section class="about-section" id="tuuh">
+            <h2>Бидний түүх</h2>
+
+            <div class="about-history">
+                <div class="about-history__text">
+                    <p class="about-tagline">
+                        Их амжилтын эхлэл нэг нүүдлээс...
+                    </p>
+
+                    <p>
+                        Манай шатрын академи нь шатрын спортыг хүүхэд, залууст
+                        түгээн дэлгэрүүлэх, тэдний оюуны хөгжилд хувь нэмэр
+                        оруулах хүсэл тэмүүллээс үүдэн бий болсон.
+                    </p>
+
+                    <p>
+                        Бид шатрын хөлөг дээрх нүүдэл бүр шинэ боломжийг нээж,
+                        гаргасан шийдвэр бүр үнэ цэнтэй туршлага болдог гэдэгт итгэдэг.
+                    </p>
+
+                    <p>
+                        Энэхүү үзэл санаанд тулгуурлан суралцагч бүрийн онцлог,
+                        чадварт тохирсон сургалтын орчныг бүрдүүлж, шатрын мэдлэгээс
+                        гадна тууштай байдал, хариуцлага, өөртөө итгэх итгэлийг
+                        төлөвшүүлэхийг эрхэмлэдэг.
+                    </p>
+                </div>
+
+                <!-- DOM-д текстийн дараа, өргөн дэлгэц дээр CSS order-оор зүүн талд гарна -->
+                <figure class="about-figure">
+                    <img src="board.svg" width="480" height="480"
+                         alt="Шатрын самбар дээр морь найман боломжит нүүдэлтэй">
+                    <figcaption>Нэг нүүдэл — найман боломж</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ЭШЛЭЛ: бүтэн өргөнтэй зурвас -->
+        <aside class="about-quote about-quote--wide" aria-label="Эшлэл">
+            <span class="about-quote__icon" aria-hidden="true">♞</span>
+            <blockquote class="about-quote__body">
+                <p class="about-quote__text">
+                    «Шатар бол зүгээр нэг тоглоом биш,
+                    сэтгэлгээний аргачлал.»
+                </p>
+                <footer class="about-quote__author">
+                    — <cite>Юдит Полгар</cite>
+                </footer>
+            </blockquote>
+        </aside>
+
+        <!-- 10 ЖИЛИЙН АЯЛАЛ: морь нүүдэл бүрээр шат ахина -->
+        <section class="about-section timeline" id="aylal">
+            <h2>Нэг нүүдлээс эхэлсэн 10 жилийн аялал</h2>
+
+            <div class="timeline__track" aria-hidden="true">
+                <div class="timeline__board">
+                    <div class="timeline__square"><span>1</span></div>
+                    <div class="timeline__square"><span>3</span></div>
+                    <div class="timeline__square"><span>5</span></div>
+                    <div class="timeline__square"><span>8</span></div>
+                    <div class="timeline__square"><span>10</span></div>
+                </div>
+                <div class="timeline__knight"><span class="timeline__piece">♞</span></div>
+            </div>
+
+            <ol class="timeline__steps">
+                <li class="timeline__step">
+                    <strong>1-р жил</strong>
+                    <p>Академи анхны суралцагчидтайгаа үүдээ нээв.</p>
+                </li>
+                <li class="timeline__step">
+                    <strong>3-р жил</strong>
+                    <p>Анхны тэмцээнд оролцож, туршлага хуримтлуулав.</p>
+                </li>
+                <li class="timeline__step">
+                    <strong>5-р жил</strong>
+                    <p>Дасгалжуулагчдын баг бүрдэж, сургалтын түвшнүүд тогтов.</p>
+                </li>
+                <li class="timeline__step">
+                    <strong>8-р жил</strong>
+                    <p>Суралцагчид тэмцээнээс медаль хүртэж эхлэв.</p>
+                </li>
+                <li class="timeline__step">
+                    <strong>10-р жил</strong>
+                    <p>120 гаруй суралцагчтай, тогтвортой хөгжиж буй академи боллоо.</p>
+                </li>
+            </ol>
+
+            <button type="button" class="timeline__replay">Аяллыг дахин үзэх</button>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

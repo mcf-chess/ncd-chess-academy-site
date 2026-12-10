@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Багш, Coach | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Amaraa.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container coach-page">
+
+        <nav class="journey" aria-label="Багш сонгох алхмууд">
+            <ol>
+                <li><a href="Amaraa.html" aria-current="step"><span class="j-num">1</span><span class="j-text"><b>Багш нар</b><small>Түвшнээрээ шүүх</small></span></a></li>
+                <li><a href="coach.html" data-keep="coach"><span class="j-num">2</span><span class="j-text"><b>Танилцах</b><small>Туршлагыг нь харах</small></span></a></li>
+                <li><a href="lesson-format.html" data-keep="coach"><span class="j-num">3</span><span class="j-text"><b>Хэлбэр</b><small>Хувийн эсвэл бүлэг</small></span></a></li>
+                <li><a href="ask-coach.html" data-keep="coach,format"><span class="j-num">4</span><span class="j-text"><b>Асуух</b><small>Багшаас асуух</small></span></a></li>
+                <li><a href="faq.html"><span class="j-num">5</span><span class="j-text"><b>Тусламж</b><small>Түгээмэл асуулт</small></span></a></li>
+            </ol>
+        </nav>
+
+        <section class="coach-hero">
+
+            <div class="hero-scene" aria-hidden="true">
+                <div class="hero-light"></div>
+                <div class="hero-far">
+                    <span>♜︎ ♞︎ ♝︎ ♛︎ ♚︎ ♝︎ ♞︎ ♜︎ </span><span>♜︎ ♞︎ ♝︎ ♛︎ ♚︎ ♝︎ ♞︎ ♜︎ </span>
+                </div>
+                <div class="hero-board"></div>
+                <div class="hero-walker">
+                    <div class="walker-bob">
+                        <span class="stage s1"><small>Анхан</small>♟︎</span>
+                        <span class="stage s2"><small>Дунд</small>♟︎</span>
+                        <span class="stage s3"><small>Ахисан</small>♟︎</span>
+                        <span class="stage s4"><small>Мастер</small>♛︎</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <p class="coach-eyebrow">NCD CHESS ACADEMY</p>
+                <h1 class="page-title">Багш, Coach</h1>
+                <p class="coach-intro">
+                    Түвшиндээ тохирох дасгалжуулагчаа 5 алхмаар сонгоорой:
+                    шүүх, танилцах, хичээлийн хэлбэрээ сонгох, багшдаа асуух.
+                </p>
+                <a class="hero-btn" href="#coaches">Багш нартай танилцах</a>
+            </div>
+        </section>
+
+        <section id="coaches" class="coach-list">
+            <div class="coach-head">
+                <div>
+                    <h2>Манай багш нар</h2>
+                    <p>Түвшиндээ тохирох дасгалжуулагчаа сонгоорой</p>
+                </div>
+                <span id="coach-count" class="coach-count" aria-live="polite">5 багш</span>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Заах түвшнээр шүүх">
+                <label class="visually-hidden" for="coach-search">Багш хайх</label>
+                <input id="coach-search" class="coach-search" type="search" placeholder="Хайх: нэр, цол, хэл, он…" autocomplete="off">
+                <span class="filter-label">Таны түвшин:</span>
+                <button class="chip" type="button" data-level="all" aria-pressed="true">Бүгд</button>
+                <button class="chip" type="button" data-level="beginner" aria-pressed="false">Анхан</button>
+                <button class="chip" type="button" data-level="intermediate" aria-pressed="false">Дунд</button>
+                <button class="chip" type="button" data-level="advanced" aria-pressed="false">Ахисан</button>
+            </div>
+            <p id="filter-empty" class="status status-empty" hidden>Тохирох багш олдсонгүй. Өөр түвшин эсвэл үг сонгоно уу.</p>
+            <div class="coach-grid">
+                <article class="coach-card" data-levels="advanced">
+                    <div class="flip">
+                        <div class="flip-inner">
+                            <div class="card-front">
+                                <div class="coach-photo">
+                                    <img src="images/enkhtuul.jpg" alt="Алтан-Өлзийн Энхтуул" loading="lazy">
+                                    <span class="coach-badge">WGM</span>
+                                </div>
+                                <div class="coach-info">
+                                    <p class="coach-role">Академийн үүсгэн байгуулагч</p>
+                                    <h3>Алтан-Өлзийн Энхтуул</h3>
+                                    <p class="coach-level">♟ Ахисан шат</p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Алтан-Өлзийн Энхтуул</h3>
+                                <p>Их мастер (WGM), Монгол Улсын Гавьяат тамирчин, ОУ-ын Шатрын Холбооны дасгалжуулагч. Монгол Улсын 25 дахь шатрын аварга, Франц Улсын шатрын клубын легионер тамирчин.</p>
+                                <ul>
+                                <li>Ахлах дасгалжуулагч, АНЭУ-ын Аль-Айн хотын төв шатрын клуб, 2015-2016</li>
+                                <li>Ахлах дасгалжуулагч, Элит Брэйн ФИДЕ шатрын академи, 2017-2019; одоо зөвлөх багш</li>
+                                <li>Ахлах дасгалжуулагч, АНУ-ын Сан Франциско хотын SUR академи, 2019 оноос одоо хүртэл цахим</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="tool-btn flip-btn" type="button" aria-pressed="false">↻ Намтар</button>
+                        <a class="card-link" href="coach.html?id=1">Дэлгэрэнгүй<span class="visually-hidden">: Алтан-Өлзийн Энхтуул</span> →</a>
+                        <a class="card-link" href="ask-coach.html?coach=1">Асуух<span class="visually-hidden">: Алтан-Өлзийн Энхтуул</span></a>
+                    </div>
+                </article>
+
+                <article class="coach-card" data-levels="advanced">
+                    <div class="flip">
+                        <div class="flip-inner">
+                            <div class="card-front">
+                                <div class="coach-photo">
+                                    <img src="images/jigjidsuren.jpeg" alt="Пүрэвийн Жигжидсүрэн" loading="lazy">
+                                    <span class="coach-badge">IM</span>
+                                </div>
+                                <div class="coach-info">
+                                    <p class="coach-role">Академийн зөвлөх багш</p>
+                                    <h3>Пүрэвийн Жигжидсүрэн</h3>
+                                    <p class="coach-level">♟ Ахисан шат</p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Пүрэвийн Жигжидсүрэн</h3>
+                                <p>Олон улсын мастер (IM), Монгол Улсын Гавьяат дасгалжуулагч.</p>
+                                <ul>
+                                <li>Үндэсний шигшээ багийн дасгалжуулагч, 1975–1991</li>
+                                <li>Монгол Улсын шатрын аварга, 1985</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="tool-btn flip-btn" type="button" aria-pressed="false">↻ Намтар</button>
+                        <a class="card-link" href="coach.html?id=2">Дэлгэрэнгүй<span class="visually-hidden">: Пүрэвийн Жигжидсүрэн</span> →</a>
+                        <a class="card-link" href="ask-coach.html?coach=2">Асуух<span class="visually-hidden">: Пүрэвийн Жигжидсүрэн</span></a>
+                    </div>
+                </article>
+
+                <article class="coach-card" data-levels="advanced">
+                    <div class="flip">
+                        <div class="flip-inner">
+                            <div class="card-front">
+                                <div class="coach-photo">
+                                    <img src="images/zhamsaran.jpg" alt="Жамсаран Цыдыпов" loading="lazy">
+                                    <span class="coach-badge">GM</span>
+                                </div>
+                                <div class="coach-info">
+                                    <p class="coach-role">Ахлах дасгалжуулагч</p>
+                                    <h3>Жамсаран Цыдыпов</h3>
+                                    <p class="coach-level">♟ Ахисан шат</p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Жамсаран Цыдыпов</h3>
+                                <p>ОХУ-ын Их мастер. Дэлхийд уран, динамик блиц тоглолтоороо танигдсан бөгөөд ACFA Mongolia-ийн ахлах дасгалжуулагчаар ажиллана.</p>
+                                <ul>
+                                <li>GM цолыг 2019 онд авсан</li>
+                                <li>ОХУ-ын блицийн аварга, 2023</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="tool-btn flip-btn" type="button" aria-pressed="false">↻ Намтар</button>
+                        <a class="card-link" href="coach.html?id=3">Дэлгэрэнгүй<span class="visually-hidden">: Жамсаран Цыдыпов</span> →</a>
+                        <a class="card-link" href="ask-coach.html?coach=3">Асуух<span class="visually-hidden">: Жамсаран Цыдыпов</span></a>
+                    </div>
+                </article>
+
+                <article class="coach-card" data-levels="intermediate">
+                    <div class="flip">
+                        <div class="flip-inner">
+                            <div class="card-front">
+                                <div class="coach-photo">
+                                    <img src="images/erdem.jpeg" alt="Эрдэм Дашибалов" loading="lazy">
+                                    <span class="coach-badge">FM</span>
+                                </div>
+                                <div class="coach-info">
+                                    <p class="coach-role">Дунд шатны дасгалжуулагч</p>
+                                    <h3>Эрдэм Дашибалов</h3>
+                                    <p class="coach-level">♟ Дунд шат</p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Эрдэм Дашибалов</h3>
+                                <p>ОХУ-ын ФИДЕ мастер. ACFA Mongolia-ийн дунд шатны дасгалжуулагчаар ажиллана.</p>
+                                <ul>
+                                <li>ОХУ, БНСУ-ын өсвөрийн тамирчидтай ажилласан туршлагатай</li>
+                                <li>Орос, Англи, Солонгос хэлээр чөлөөтэй харилцана</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="tool-btn flip-btn" type="button" aria-pressed="false">↻ Намтар</button>
+                        <a class="card-link" href="coach.html?id=4">Дэлгэрэнгүй<span class="visually-hidden">: Эрдэм Дашибалов</span> →</a>
+                        <a class="card-link" href="ask-coach.html?coach=4">Асуух<span class="visually-hidden">: Эрдэм Дашибалов</span></a>
+                    </div>
+                </article>
+
+                <article class="coach-card" data-levels="beginner intermediate">
+                    <div class="flip">
+                        <div class="flip-inner">
+                            <div class="card-front">
+                                <div class="coach-photo">
+                                    <img src="images/filip.jpg" alt="Филипп Рудовский" loading="lazy">
+                                    <span class="coach-badge">Дэд мастер</span>
+                                </div>
+                                <div class="coach-info">
+                                    <p class="coach-role">Анхан болон анхан дунд шат</p>
+                                    <h3>Филипп Рудовский</h3>
+                                    <p class="coach-level">♟ Анхан болон дунд шат</p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <h3>Филипп Рудовский</h3>
+                                <p>ОХУ-ын дэд мастер.</p>
+                                <ul>
+                                <li>19 хүртэлх насны ОХУ-ын залуучуудын аварга</li>
+                                <li>Европын блиц, рапидын залуучуудын багийн АШТ-ийн хүрэл медальт</li>
+                                <li>Орос болон Англи хэлээр чөлөөтэй харилцана</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="tool-btn flip-btn" type="button" aria-pressed="false">↻ Намтар</button>
+                        <a class="card-link" href="coach.html?id=5">Дэлгэрэнгүй<span class="visually-hidden">: Филипп Рудовский</span> →</a>
+                        <a class="card-link" href="ask-coach.html?coach=5">Асуух<span class="visually-hidden">: Филипп Рудовский</span></a>
+                    </div>
+                </article>
+            </div>
+
+            <p class="source-note">
+                Мэдээллийн эх сурвалж: багш нарын намтар, туршлага, зургийг
+                <a href="ЭХ_САЙТЫН_ХАЯГ" target="_blank" rel="noopener">ЭХ САЙТЫН НЭР</a>-аас авч,
+                товчлон найруулав (2026 оны 12-р сар).
+            </p>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/journey.js"></script>
+    <script src="js/tools.js"></script>
+    <script src="js/coach-list.js"></script>
+
+</body>
+</html>

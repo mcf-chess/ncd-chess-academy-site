@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Түвшин ба хөтөлбөр | NCD Chess Academy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d4a937'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='central' font-size='42' fill='%231f3328'%3E%E2%99%9E%EF%B8%8E%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/sumiya.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="reg-page">
+
+        <header class="reg-hero">
+            <span class="reg-piece p1" aria-hidden="true">&#9820;&#xFE0E;</span>
+            <span class="reg-piece p2" aria-hidden="true">&#9819;&#xFE0E;</span>
+            <span class="reg-piece p3" aria-hidden="true">&#9821;&#xFE0E;</span>
+            <span class="reg-piece p4" aria-hidden="true">&#9823;&#xFE0E;</span>
+
+            <div class="reg-brand">
+                <span class="reg-brand-mark" aria-hidden="true">&#9822;&#xFE0E;</span>
+                <span class="reg-brand-name">NCD <b>Chess</b> Academy</span>
+            </div>
+
+            <h1>Түвшин ба хөтөлбөр</h1>
+            <p>Шатрын аяллаа хаанаас эхлэхээ сонгоорой.</p>
+
+            <nav class="reg-tabs" aria-label="Бүртгэлийн хэсэг">
+                <a href="../burtgel-zaavar/index.html">Заавар</a>
+                <a href="../turvshin/index.html" class="active" aria-current="page">Түвшин</a>
+                <a href="../burtgel/index.html">Бүртгэл</a>
+                <a href="../tugeemel-asuult/index.html">Асуулт</a>
+            </nav>
+        </header>
+
+        <section class="reg-card wide">
+            <!-- Пешкийн аялал: CSS хөдөлгөөн (JavaScript-гүй) -->
+            <div class="scene" role="img" aria-label="Пешка шатрын хөлөг дээгүүр алхаж, өдөр шөнө солигдоно. Өдөр бүр алхам алхмаар ахих суралцах замын дүрслэл.">
+                <div class="sun" aria-hidden="true"></div>
+                <div class="night" aria-hidden="true">
+                    <span class="moon"></span>
+                    <span class="star" style="top:18%;left:22%">&#10022;</span>
+                    <span class="star" style="top:32%;left:48%">&#10022;</span>
+                    <span class="star" style="top:14%;left:70%">&#10022;</span>
+                    <span class="star" style="top:40%;left:84%">&#10022;</span>
+                </div>
+                <div class="far" aria-hidden="true"><span>&#9820;&#xFE0E;</span><span>&#9821;&#xFE0E;</span><span>&#9822;&#xFE0E;</span><span>&#9820;&#xFE0E;</span><span>&#9821;&#xFE0E;</span><span>&#9822;&#xFE0E;</span><span>&#9820;&#xFE0E;</span><span>&#9821;&#xFE0E;</span><span>&#9822;&#xFE0E;</span><span>&#9820;&#xFE0E;</span><span>&#9821;&#xFE0E;</span><span>&#9822;&#xFE0E;</span><span>&#9820;&#xFE0E;</span><span>&#9821;&#xFE0E;</span><span>&#9822;&#xFE0E;</span></div>
+                <div class="near" aria-hidden="true"></div>
+                <div class="hero-pawn" aria-hidden="true">&#9823;&#xFE0E;</div>
+                <p class="scene-caption">Пешка шиг алхам алхмаар: <b>Анхан → Дунд → Ахисан</b></p>
+            </div>
+
+            <h2 class="reg-title">Түвшин ба хөтөлбөр</h2>
+            <p class="reg-lead">Өөрт тохирох түвшнээ сонгоод шууд бүртгүүлээрэй.</p>
+
+            <!-- AJAX GET: turvshin.json -->
+            <div id="levels" class="levels"></div>
+        </section>
+
+        <section class="reg-card reveal">
+            <h2 class="reg-title">Аль түвшин тохирохоо мэдэхгүй байна уу?</h2>
+            <p class="reg-lead">Анхан шатаар бүртгүүлбэл эхний хичээл дээр багш тань түвшинг тогтоож өгнө.</p>
+            <div class="reg-cta">
+                <a href="../tugeemel-asuult/index.html" class="reg-btn ghost">Түгээмэл асуулт</a>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../../assets/js/layout.js" data-base="../../"></script>
+    <script src="../assets/sumiya.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Түгээмэл асуулт | NCD Chess Academy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d4a937'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='central' font-size='42' fill='%231f3328'%3E%E2%99%9E%EF%B8%8E%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/sumiya.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="reg-page">
+
+        <header class="reg-hero">
+            <span class="reg-piece p1" aria-hidden="true">&#9820;&#xFE0E;</span>
+            <span class="reg-piece p2" aria-hidden="true">&#9819;&#xFE0E;</span>
+            <span class="reg-piece p3" aria-hidden="true">&#9821;&#xFE0E;</span>
+            <span class="reg-piece p4" aria-hidden="true">&#9823;&#xFE0E;</span>
+
+            <div class="reg-brand">
+                <span class="reg-brand-mark" aria-hidden="true">&#9822;&#xFE0E;</span>
+                <span class="reg-brand-name">NCD <b>Chess</b> Academy</span>
+            </div>
+
+            <h1>Түгээмэл асуулт</h1>
+            <p>Бүртгэлтэй холбоотой хамгийн их асуудаг асуултууд.</p>
+
+            <nav class="reg-tabs" aria-label="Бүртгэлийн хэсэг">
+                <a href="../burtgel-zaavar/index.html">Заавар</a>
+                <a href="../turvshin/index.html">Түвшин</a>
+                <a href="../burtgel/index.html">Бүртгэл</a>
+                <a href="../tugeemel-asuult/index.html" class="active" aria-current="page">Асуулт</a>
+            </nav>
+        </header>
+
+        <section class="reg-card">
+            <div class="faq-search">
+                <span aria-hidden="true">&#9906;&#xFE0E;</span>
+                <input type="search" id="search" placeholder="Асуулт хайх... (жишээ: төлбөр)" aria-label="Асуулт хайх">
+            </div>
+            <p id="faq-count" class="faq-count" aria-live="polite">7 асуулт</p>
+
+            <div id="faq-list" class="faq-list">
+                <details class="faq">
+                    <summary>Хэдэн настайгаас бүртгүүлж болох вэ?</summary>
+                    <div class="faq-body"><p>4-өөс дээш настай хэн ч бүртгүүлж болно. Насанд хүрэгчдэд зориулсан анги ч бий.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Гэртээ шатаргүй бол яах вэ?</summary>
+                    <div class="faq-body"><p>Хичээлийн үеэр академийн шатрыг ашиглана. Гэртээ онлайнаар дасгал хийж болно.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Аль түвшинд бүртгүүлэхээ мэдэхгүй байна.</summary>
+                    <div class="faq-body"><p>Эхлээд <a href="../turvshin/index.html">Түвшин ба хөтөлбөр</a> хуудсыг үзнэ үү. Эргэлзвэл Анхан шатаар бүртгүүлэхэд багш тань түвшинг тань тогтооно.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Хичээлийн цагаа хэрхэн сонгох вэ?</summary>
+                    <div class="faq-body"><p>Маягт дээр ажлын өдрийн өглөө, орой эсвэл амралтын өдрүүдээс сонгоно.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Төлбөрөө хэзээ төлөх вэ?</summary>
+                    <div class="faq-body"><p>Төлбөрийг эхний хичээлийн өдөр танхимд төлнө.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Бүртгэлээ цуцалж болох уу?</summary>
+                    <div class="faq-body"><p>Болно. Хичээл эхлэхээс өмнө манай утсаар холбогдоно уу.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Бүртгүүлсний дараа юу болох вэ?</summary>
+                    <div class="faq-body"><p>Багш таны бүртгүүлсэн утсаар холбогдож, хичээлийн хуваарийг танилцуулна.</p></div>
+                </details>
+            </div>
+
+            <div id="empty" class="reg-state empty" hidden>
+                <span class="icon">&#9823;&#xFE0E;</span>
+                <span>Таны хайлтад тохирох асуулт олдсонгүй.</span>
+            </div>
+        </section>
+
+        <section class="reg-card reveal">
+            <h2 class="reg-title">Хариултаа олсон уу?</h2>
+            <p class="reg-lead">Тэгвэл одоо бүртгүүлээд эхний хичээлдээ ирээрэй.</p>
+            <div class="reg-cta">
+                <a href="../burtgel/index.html" class="reg-btn">Бүртгүүлэх →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../../assets/js/layout.js" data-base="../../"></script>
+    <script src="../assets/sumiya.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бүртгэл амжилттай | NCD Chess Academy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d4a937'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='central' font-size='42' fill='%231f3328'%3E%E2%99%9E%EF%B8%8E%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/sumiya.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="reg-page">
+
+        <header class="reg-hero">
+            <span class="reg-piece p1" aria-hidden="true">&#9820;&#xFE0E;</span>
+            <span class="reg-piece p2" aria-hidden="true">&#9819;&#xFE0E;</span>
+            <span class="reg-piece p3" aria-hidden="true">&#9821;&#xFE0E;</span>
+            <span class="reg-piece p4" aria-hidden="true">&#9823;&#xFE0E;</span>
+
+            <div class="reg-brand">
+                <span class="reg-brand-mark" aria-hidden="true">&#9822;&#xFE0E;</span>
+                <span class="reg-brand-name">NCD <b>Chess</b> Academy</span>
+            </div>
+
+            <h1>Баярлалаа!</h1>
+            <p>Таны хүсэлтийг хүлээн авлаа.</p>
+
+            <nav class="reg-tabs" aria-label="Бүртгэлийн хэсэг">
+                <a href="../burtgel-zaavar/index.html">Заавар</a>
+                <a href="../turvshin/index.html">Түвшин</a>
+                <a href="../burtgel/index.html">Бүртгэл</a>
+                <a href="../tugeemel-asuult/index.html">Асуулт</a>
+            </nav>
+        </header>
+
+        <!-- Сервер хадгалсны дараа л харагдана -->
+        <section id="ok" class="reg-card ok-card" hidden>
+            <div class="confetti" aria-hidden="true"><span style="--x:6%;--d:0s;--r:200deg">&#9823;&#xFE0E;</span><span style="--x:18%;--d:0.4s;--r:-160deg">&#9822;&#xFE0E;</span><span style="--x:30%;--d:0.15s;--r:240deg">&#9819;&#xFE0E;</span><span style="--x:42%;--d:0.6s;--r:-220deg">&#9821;&#xFE0E;</span><span style="--x:54%;--d:0.25s;--r:180deg">&#9820;&#xFE0E;</span><span style="--x:66%;--d:0.5s;--r:-200deg">&#9823;&#xFE0E;</span><span style="--x:78%;--d:0.1s;--r:260deg">&#9818;&#xFE0E;</span><span style="--x:90%;--d:0.45s;--r:-180deg">&#9822;&#xFE0E;</span></div>
+
+            <svg class="check" viewBox="0 0 100 100" aria-hidden="true">
+                <circle class="check-circle" cx="50" cy="50" r="44"/>
+                <path class="check-mark" d="M30 52 l14 14 l26 -30"/>
+            </svg>
+
+            <h2 class="ok-title">Бүртгэл амжилттай!</h2>
+            <p class="ok-lead"><b id="ner"></b>, NCD Chess Academy-д тавтай морил.</p>
+
+            <ol class="ok-next">
+                <li><span>&#9742;&#xFE0E;</span> Багш таны бүртгүүлсэн утсаар холбогдоно</li>
+                <li><span>&#9998;&#xFE0E;</span> Хичээлийн хуваарийг танилцуулна</li>
+                <li><span>&#9822;&#xFE0E;</span> Эхний хичээл дээр уулзана</li>
+            </ol>
+
+            <div class="ok-actions">
+                <a href="../../ehleh/Ganaa.html" class="reg-btn">Нүүр хуудас</a>
+                <a href="../turvshin/index.html" class="reg-btn ghost">Хөтөлбөр үзэх</a>
+            </div>
+        </section>
+
+        <!-- Маягт илгээгээгүй шууд орж ирсэн үед -->
+        <section id="none" class="reg-card none-card" hidden>
+            <div class="none-icon" aria-hidden="true">&#9817;&#xFE0E;</div>
+            <h2 class="ok-title">Бүртгэлийн мэдээлэл олдсонгүй</h2>
+            <p class="ok-lead">Та маягт бөглөж илгээгээгүй, эсвэл хуудсыг дахин ачаалсан байна.</p>
+            <div class="ok-actions">
+                <a href="../burtgel/index.html" class="reg-btn">Бүртгүүлэх →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../../assets/js/layout.js" data-base="../../"></script>
+    <script src="../assets/sumiya.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

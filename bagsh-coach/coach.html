@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Багшийн дэлгэрэнгүй | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Amaraa.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container coach-page">
+
+        <nav class="journey" aria-label="Багш сонгох алхмууд">
+            <ol>
+                <li><a href="Amaraa.html"><span class="j-num">1</span><span class="j-text"><b>Багш нар</b><small>Түвшнээрээ шүүх</small></span></a></li>
+                <li><a href="coach.html" data-keep="coach" aria-current="step"><span class="j-num">2</span><span class="j-text"><b>Танилцах</b><small>Туршлагыг нь харах</small></span></a></li>
+                <li><a href="lesson-format.html" data-keep="coach"><span class="j-num">3</span><span class="j-text"><b>Хэлбэр</b><small>Хувийн эсвэл бүлэг</small></span></a></li>
+                <li><a href="ask-coach.html" data-keep="coach,format"><span class="j-num">4</span><span class="j-text"><b>Асуух</b><small>Багшаас асуух</small></span></a></li>
+                <li><a href="faq.html"><span class="j-num">5</span><span class="j-text"><b>Тусламж</b><small>Түгээмэл асуулт</small></span></a></li>
+            </ol>
+        </nav>
+
+        <p class="breadcrumb"><a href="Amaraa.html">Багш нар</a> <span aria-hidden="true">/</span> <span id="crumb-name">Дэлгэрэнгүй</span></p>
+
+        <p id="profile-status" class="status" role="status"></p>
+
+        <div id="coach-picker" class="coach-picker" hidden></div>
+
+        <article id="profile" class="profile" hidden>
+            <aside class="profile-side">
+                <figure class="profile-photo">
+                    <img id="p-photo" src="" alt="">
+                    <figcaption id="p-title" class="profile-title"></figcaption>
+                </figure>
+                <dl class="profile-facts">
+                    <div>
+                        <dt>Заах түвшин</dt>
+                        <dd id="p-level"></dd>
+                    </div>
+                    <div>
+                        <dt>Ажилласан газар</dt>
+                        <dd id="p-count"></dd>
+                    </div>
+                    <div>
+                        <dt>Онлайн хичээл</dt>
+                        <dd><span id="p-online" class="badge"></span></dd>
+                    </div>
+                    <div>
+                        <dt>Профайл шинэчилсэн</dt>
+                        <dd id="p-updated"></dd>
+                    </div>
+                </dl>
+            </aside>
+
+            <div class="profile-main">
+                <p id="p-role" class="coach-role"></p>
+                <h1 id="p-name" class="profile-name"></h1>
+                <p id="p-bio" class="profile-bio"></p>
+
+                <h2>Туршлага ба амжилт</h2>
+                <ol id="p-experience" class="timeline"></ol>
+
+                <div class="profile-actions">
+                    <a id="p-ask" class="btn btn-ghost" href="ask-coach.html" data-keep="coach">Шууд асуух</a>
+                    <a class="btn btn-ghost" href="Amaraa.html#coaches">Бусад багш</a>
+                </div>
+            </div>
+        </article>
+
+        <nav id="profile-pager" class="pager" aria-label="Өмнөх, дараагийн багш" hidden>
+            <a id="prev-link" class="pager-link" href="#">← <span></span></a>
+            <a id="next-link" class="pager-link" href="#"><span></span> →</a>
+        </nav>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/journey.js"></script>
+    <script src="js/tools.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/coach.js"></script>
+
+</body>
+</html>

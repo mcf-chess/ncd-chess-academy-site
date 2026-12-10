@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Шатрын ширхэг бүрийн нүүдэл, шатрын түүх, монгол шатар.">
+    <title>Шатрын ертөнц | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Enkhbileg.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="container about-page">
+        <h1 class="page-title">Шатрын ертөнц</h1>
+
+        <nav class="about-subnav" aria-label="Бидний тухай хэсгүүд">
+            <ul>
+                <li><a href="Enkhbileg.html">Бидний замнал</a></li>
+                <li><a href="Enkhbileg-amjilt.html">Амжилтын эзэд</a></li>
+                <li><a href="Enkhbileg-ertunts.html" aria-current="page">Шатрын ертөнц</a></li>
+                <li><a href="Enkhbileg-bolovsrol.html">Шатрын боловсрол</a></li>
+                <li><a href="Enkhbileg-une-tsen.html">Шатрын үнэ цэн</a></li>
+            </ul>
+        </nav>
+
+        <div class="magazine">
+            <div class="magazine__main">
+
+                <section class="about-section" id="shatar-gj">
+                    <h2>Шатар гэж юу вэ?</h2>
+                    <p class="about-tagline">Нэг самбар, хоёр тал, дүрэм нь энгийн ч боломж нь хязгааргүй.</p>
+                    <p>
+                        Шатар бол 8×8 буюу 64 нүхтэй самбар дээр хоёр хүн
+                        ээлжлэн нүүж тоглодог стратегийн тоглоом. Тал бүр 16 ширхэгтэй
+                        эхэлдэг бөгөөд зорилго нь эсрэг талын ноёнг мат хийх юм.
+                    </p>
+                    <p>
+                        Ширхэг бүр өөр өөр нүүдэлтэй тул тоглогч нүүдэл бүрийн өмнө
+                        өөрийн болон өрсөлдөгчийн боломжийг тооцоолж, сонголт хийдэг.
+                    </p>
+                </section>
+
+                <section class="about-section" id="shirheg">
+                    <h2>Ширхэг бүрийн нүүдэл</h2>
+                    <p>Ширхгийг сонговол самбар дээр боломжит нүүдэл нь тодорно.</p>
+
+                    <div class="piece-explorer">
+                        <div id="piece-buttons" class="piece-buttons" role="group" aria-label="Ширхэг сонгох"></div>
+
+                        <div id="piece-status" role="status" aria-live="polite"></div>
+                        <noscript><p class="note">Ширхгийн нүүдлийг харуулахад JavaScript шаардлагатай. Хөтөч дээрээ JavaScript-ийг идэвхжүүлнэ үү.</p></noscript>
+
+                        <div class="piece-layout" id="piece-layout" hidden>
+                            <div id="piece-board" class="chessboard" role="img" aria-label="Шатрын самбар"></div>
+                            <div id="piece-info" class="piece-info" aria-live="polite"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="about-section" id="tuuh-shatar">
+                    <h2>Шатрын түүхэн замнал</h2>
+                    <ol class="history-list">
+                        <li class="history-list__item">
+                            <span class="history-list__tag">6-р зуун</span>
+                            <div>
+                                <h3>Чатуранга</h3>
+                                <p>Шатрын эртний өвөг тоглоом нь Энэтхэгт бий болсон гэж ихэнх судлаач үздэг. Нэрийн утга нь "цэргийн дөрвөн анги".</p>
+                            </div>
+                        </li>
+                        <li class="history-list__item">
+                            <span class="history-list__tag">Дундад зуун</span>
+                            <div>
+                                <h3>Шатранж</h3>
+                                <p>Тоглоом Персээр дамжин Арабын ертөнц, Европт тархаж, дүрэм нь өөрчлөгдсөөр байв.</p>
+                            </div>
+                        </li>
+                        <li class="history-list__item">
+                            <span class="history-list__tag">15-р зуун</span>
+                            <div>
+                                <h3>Орчин үеийн хэлбэр</h3>
+                                <p>Тоглоом өнөөгийн хэлбэртээ ойролцоо болж, бэрс ба тэмээний нүүдэл өргөжсөн.</p>
+                            </div>
+                        </li>
+                        <li class="history-list__item">
+                            <span class="history-list__tag">1924 он</span>
+                            <div>
+                                <h3>FIDE байгуулагдав</h3>
+                                <p>Дэлхийн шатрын холбоо 1924 оны 7-р сарын 20-нд Парист байгуулагдсан.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="about-section" id="mongol-shatar">
+                    <h2>Монгол шатар</h2>
+                    <p>
+                        Монголд шатар өөрийн гэсэн хэлбэрээр хөгжиж, ширхгүүд нь монгол нэртэй.
+                        Ширхэг бүрийн монгол нэр ба олон улсын шатар дахь нэр:
+                    </p>
+                    <dl class="name-grid">
+                        <div class="name-grid__item"><dt>Ноён</dt><dd>Олон улсын шатарт: king</dd></div>
+                        <div class="name-grid__item"><dt>Бэрс</dt><dd>Олон улсын шатарт: queen</dd></div>
+                        <div class="name-grid__item"><dt>Тэрэг</dt><dd>Олон улсын шатарт: rook</dd></div>
+                        <div class="name-grid__item"><dt>Тэмээ</dt><dd>Олон улсын шатарт: bishop</dd></div>
+                        <div class="name-grid__item"><dt>Морь</dt><dd>Олон улсын шатарт: knight</dd></div>
+                        <div class="name-grid__item"><dt>Хүү</dt><dd>Олон улсын шатарт: pawn</dd></div>
+                    </dl>
+                </section>
+            </div>
+
+            <aside class="magazine__aside" aria-label="Мэдэх үү?">
+                <h2 class="magazine__aside-title">Мэдэх үү?</h2>
+                <div class="fact"><span class="fact__big">64</span><span>нүхтэй самбар дээр тал бүр 16 ширхэгтэй эхэлнэ.</span></div>
+                <div class="fact"><span class="fact__big">1972</span><span>онд Бобби Фишер Борис Спасскийг хожиж дэлхийн аварга болсон.</span></div>
+                <div class="fact"><span class="fact__big">1997</span><span>онд Гарри Каспаров "Deep Blue" компьютертэй хийсэн матчид ялагдсан нь шатрын түүхэн үйл явдал болсон.</span></div>
+                <div class="fact"><span class="fact__big">7-р сарын 20</span><span>нь НҮБ-ын 2019 оны шийдвэрээр Дэлхийн шатрын өдөр болсон.</span></div>
+            </aside>
+        </div>
+
+        <section class="about-section sources" id="eh-survalj">
+            <h2>Мэдээллийн эх сурвалж</h2>
+            <ul>
+                <li><a href="https://old.fide.com/fide.html">FIDE: байгуулагдсан түүх, шатрын гарал үүсэл</a></li>
+                <li><a href="https://www.britannica.com/topic/chess/History">Britannica: Chess, History</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Shatar">Wikipedia: Shatar (монгол шатрын ширхгийн нэр)</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/ertunts.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Хүүхдийн шатрын улсын аварга шалгаруулах тэмцээн",
+    "category": "Хүүхдийн",
+    "student": "Б. Тэмүүлэн",
+    "place": 1,
+    "date": "2025-03-15",
+    "isInternational": false,
+    "participants": 86
+  },
+  {
+    "id": 2,
+    "name": "Өсвөрийн шатрын нээлттэй тэмцээн",
+    "category": "Өсвөрийн",
+    "student": "Г. Номин",
+    "place": 2,
+    "date": "2025-06-21",
+    "isInternational": false,
+    "participants": 54
+  },
+  {
+    "id": 3,
+    "name": "Улаанбаатар хотын шатрын нээлттэй аварга",
+    "category": "Хүүхдийн",
+    "student": "Д. Мөнх-Эрдэнэ",
+    "place": 3,
+    "date": "2025-09-07",
+    "isInternational": false,
+    "participants": 120
+  },
+  {
+    "id": 4,
+    "name": "Азийн залуучуудын шатрын тэмцээн",
+    "category": "Өсвөрийн",
+    "student": "Ц. Сарнай",
+    "place": 3,
+    "date": "2026-04-12",
+    "isInternational": true,
+    "participants": 210
+  },
+  {
+    "id": 5,
+    "name": "Олон улсын хүүхдийн шатрын фестиваль",
+    "category": "Хүүхдийн",
+    "student": "О. Билгүүн",
+    "place": 1,
+    "date": "2026-08-30",
+    "isInternational": true,
+    "participants": 175
+  },
+  {
+    "id": 6,
+    "name": "Хаврын нээлттэй шатрын тэмцээн",
+    "category": "Хүүхдийн",
+    "student": "Н. Хүслэн",
+    "place": 2,
+    "date": "2023-04-22",
+    "isInternational": false,
+    "participants": 48
+  },
+  {
+    "id": 7,
+    "name": "Сургуулийн дунд шатрын улсын тэмцээн",
+    "category": "Хүүхдийн",
+    "student": "А. Тулга",
+    "place": 3,
+    "date": "2023-10-14",
+    "isInternational": false,
+    "participants": 72
+  },
+  {
+    "id": 8,
+    "name": "Өвлийн шатрын нээлттэй аварга",
+    "category": "Өсвөрийн",
+    "student": "Ш. Мишээл",
+    "place": 1,
+    "date": "2024-01-20",
+    "isInternational": false,
+    "participants": 40
+  },
+  {
+    "id": 9,
+    "name": "Улаанбаатар хотын хүүхдийн шатрын аварга",
+    "category": "Хүүхдийн",
+    "student": "Л. Золбоо",
+    "place": 2,
+    "date": "2024-05-11",
+    "isInternational": false,
+    "participants": 95
+  },
+  {
+    "id": 10,
+    "name": "Өсвөрийн шатрын улсын аварга шалгаруулах тэмцээн",
+    "category": "Өсвөрийн",
+    "student": "Б. Эрхэмбаяр",
+    "place": 3,
+    "date": "2024-09-28",
+    "isInternational": false,
+    "participants": 66
+  },
+  {
+    "id": 11,
+    "name": "Зүүн Азийн хүүхдийн шатрын нээлттэй тэмцээн",
+    "category": "Хүүхдийн",
+    "student": "Т. Саруул",
+    "place": 2,
+    "date": "2024-07-06",
+    "isInternational": true,
+    "participants": 130
+  },
+  {
+    "id": 12,
+    "name": "Намрын нээлттэй шатрын тэмцээн",
+    "category": "Хүүхдийн",
+    "student": "Д. Алтанцэцэг",
+    "place": 1,
+    "date": "2025-11-02",
+    "isInternational": false,
+    "participants": 58
+  },
+  {
+    "id": 13,
+    "name": "Олон улсын өсвөрийн шатрын нээлттэй тэмцээн",
+    "category": "Өсвөрийн",
+    "student": "Э. Анужин",
+    "place": 2,
+    "date": "2025-05-18",
+    "isInternational": true,
+    "participants": 98
+  },
+  {
+    "id": 14,
+    "name": "Улсын шатрын баяр наадам",
+    "category": "Хүүхдийн",
+    "student": "Ж. Ариунболд",
+    "place": 1,
+    "date": "2026-02-14",
+    "isInternational": false,
+    "participants": 110
+  },
+  {
+    "id": 15,
+    "name": "Шинэ жилийн шатрын нээлттэй тэмцээн",
+    "category": "Өсвөрийн",
+    "student": "М. Энхжин",
+    "place": 3,
+    "date": "2026-11-22",
+    "isInternational": false,
+    "participants": 44
+  }
+]

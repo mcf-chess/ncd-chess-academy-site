@@ -1,0 +1,977 @@
+/* ===== 1. ХУУДАСНЫ ӨРГӨН ===== */
+/* ≤ 720px: дэлгэцийн өргөнд багтана */
+.container.about-page {
+  width: 100%;
+  max-width: none;
+  padding-inline: 16px;
+  overflow-wrap: break-word;
+}
+
+/* 721–799px */
+@media (min-width: 721px) {
+  .container.about-page {
+    max-width: 720px;
+    padding-inline: 24px;
+  }
+}
+
+/* 800–999px */
+@media (min-width: 800px) {
+  .container.about-page {
+    max-width: 800px;
+  }
+}
+
+/* ≥ 1000px */
+@media (min-width: 1000px) {
+  .container.about-page {
+    max-width: 960px;
+  }
+}
+
+/* ===== 2. ЕРӨНХИЙ хэсэг ===== */
+
+.about-section {
+  margin-top: 48px;
+  scroll-margin-top: 120px;
+}
+
+/* Гарчиг: зүүн талдаа алтан босоо зураастай */
+.about-section h2 {
+  margin: 0 0 24px;
+  padding-left: 16px;
+  border-left: 8px solid var(--color-accent);
+  font-size: 24px;
+  color: var(--color-primary);
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: 0 0 16px;
+  line-height: 1.7;
+}
+
+.about-tagline {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+
+/* Цагаан дэвсгэр, алтан хүрээтэй эшлэл */
+.about-quote {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  border: 2px solid var(--color-accent);
+  border-radius: 12px;
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.about-quote__icon {
+  font-size: 32px;
+  line-height: 1;
+  color: var(--color-accent);
+}
+
+.about-quote__body {
+  margin: 0;
+}
+
+.about-quote .about-quote__text {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: var(--color-primary);
+}
+
+.about-quote .about-quote__author {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--color-primary);
+}
+
+.about-quote cite {
+  font-style: normal;   /* cite анхдагчаар налуу болдог */
+  font-weight: bold;
+}
+
+
+/* ===== БИДНИЙ ТҮҮХ: текст + уян зураг (Flexbox + order) ===== */
+
+/* ≤ 720px: нэг багана — текст, дараа нь зураг */
+.about-history {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about-history__text {
+  min-width: 0;
+}
+
+.about-figure {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+/* УЯН ЗУРАГ: хайрцагтайгаа хамт жижгэрч, харьцаа алдагдахгүй */
+.about-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.about-figure figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+/* ≥ 721px: хоёр багана, order-оор зураг зүүн талд гарна */
+@media (min-width: 721px) {
+  .about-history {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 48px;
+  }
+
+  .about-history__text {
+    flex: 3 1 0;
+  }
+
+  .about-figure {
+    order: -1;       /* HTML дээр сүүлд, харагдахдаа эхэнд */
+    flex: 2 1 0;
+    min-width: 0;
+    margin: 0;
+  }
+}
+
+
+/* ===== 3. ЕРӨНХИЙ ХЭМЖЭЭ, ГАРЧИГ ===== */
+
+.about-page,
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-page {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  padding-bottom: 40px;
+}
+
+/* ===== Гарчгийн ногоон-хар шоон дэвсгэр ===== */
+.about-page .page-title {
+  margin: 0 0 40px;
+  padding: 40px 32px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 32px;
+  background: repeating-conic-gradient(#2d4a39 0 25%, #1f3328 0 50%) 0 0 / 56px 56px;
+}
+
+/* ===== Сургалтын хөтөлбөр: төлөв, шүүлтүүр, хүснэгт ===== */
+.status {
+  margin: 8px 0 16px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.status--loading { background: #e8eefc; color: #1f2f5c; }
+.status--success { background: #e3f4e8; color: #1f3328; }
+.status--empty   { background: #fff6dd; color: #5c4a10; }
+.status--error   { background: #fde4e4; color: #8a1c1c; }
+
+#result-view { overflow-x: auto; margin-bottom: 32px; }
+#result-view table { width: 100%; border-collapse: collapse; }
+#result-view th,
+#result-view td {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+#result-view th { background: var(--color-primary); color: #fff; }
+#result-view tbody tr { transition: background-color 0.2s ease; }
+#result-view tbody tr:hover { background-color: #f3efe2; }
+
+/* ===== Бие даалт 2: гүйлгэхэд идэвхжих animation ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes knight-hop {
+  0%   { transform: translate(0, 0); }
+  35%  { transform: translate(0, -32px); }
+  65%  { transform: translate(18px, -32px); }
+  100% { transform: translate(0, 0); }
+}
+.about-quote__icon { display: inline-block; }
+.about-quote.is-visible .about-quote__icon {
+  animation: knight-hop 1.2s ease-in-out 1;
+}
+
+/* ===== 10 жилийн аялал: морь нүүдэл бүрээр шат ахина ===== */
+.timeline__track {
+  position: relative;
+  margin-top: 64px;            /* морь үсрэх зай */
+  margin-bottom: 24px;
+}
+
+.timeline__board {
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.timeline__square {
+  display: flex;
+  flex: 1 1 0;
+  align-items: flex-end;
+  justify-content: flex-end;
+  min-width: 0;
+  aspect-ratio: 1.6;
+  padding: 4px 8px;
+  background: #e8d9b5;
+  color: #1f3328;
+  font-size: 14px;
+  font-weight: bold;
+  transition: box-shadow 0.4s ease;
+}
+.timeline__square:nth-child(even) {
+  background: #2d4a39;
+  color: #e8d9b5;
+}
+.timeline.js .timeline__square.is-reached {
+  box-shadow: inset 0 0 0 4px var(--color-accent);  /* хар/цагаан өнгө хэвээр, алтан хүрээ нэмэгдэнэ */
+}
+
+.timeline__knight {
+  position: absolute;
+  top: 50%;
+  left: 10%;                   /* JS шинэчилнэ: (i + 0.5) / N */
+  transform: translate(-50%, -50%);
+  transition: left 1.2s ease-in-out;
+  pointer-events: none;
+}
+
+.timeline__piece {
+  display: block;
+  font-size: clamp(28px, 8vw, 48px);
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 3px #000, 0 0 3px #000, 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* нүүдэл бүрт нум хэлбэрээр үсэрнэ */
+@keyframes timeline-hop {
+  0%, 100% { transform: translateY(0)     rotate(0); }
+  50%      { transform: translateY(-48px) rotate(-18deg); }
+}
+.timeline__knight.hop .timeline__piece {
+  animation: timeline-hop 1.2s ease-in-out;
+}
+
+.timeline__steps {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline__step {
+  margin-bottom: 12px;
+  padding: 4px 0 4px 16px;
+  border-left: 4px solid #ccc;
+}
+.timeline__step strong { color: var(--color-primary); }
+.timeline__step p { margin: 4px 0 0; }
+
+/* JS ажиллаж байвал хүрээгүй алхмууд бүдэг харагдана */
+.timeline.js .timeline__step {
+  opacity: 0.4;
+  transition: opacity 0.4s ease, border-color 0.4s ease;
+}
+.timeline.js .timeline__step.is-reached {
+  opacity: 1;
+  border-left-color: var(--color-accent);
+}
+
+.timeline__replay {
+  min-height: 48px;
+  padding: 0 24px;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+.timeline__replay:hover,
+.timeline__replay:focus-visible {
+  background: var(--color-primary);
+  color: #fff;
+}
+.timeline__replay[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  #result-view tbody tr { transition: none; }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .about-quote.is-visible .about-quote__icon { animation: none; }
+  .timeline__knight { transition: none; }
+  .timeline__knight.hop .timeline__piece { animation: none; }
+  .timeline__square,
+  .timeline.js .timeline__step { transition: none; }
+}
+
+/* ===== Эрэмбэлэх товч, жижиг дэлгэц дээрх хүснэгт ===== */
+.sort-btn {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+.sort-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ≤ 720px: мөр бүр нэг карт болно, хэвтээ гүйлгэлт хэрэггүй */
+@media (max-width: 720px) {
+  #result-view thead { display: none; }
+  #result-view table,
+  #result-view tbody,
+  #result-view tr,
+  #result-view td { display: block; width: 100%; }
+  #result-view tr {
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  #result-view td {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border: 0;
+    border-bottom: 1px solid #eee;
+  }
+  #result-view td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: var(--color-primary);
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* =====================================================================
+   БИДНИЙ ТУХАЙ: 5 ХУУДСЫН НИЙТЛЭГ БА ХУУДАС БҮРИЙН ЗАГВАР
+   ===================================================================== */
+
+.about-page img { max-width: 100%; }
+
+.about-lead {
+  font-size: 18px;
+  color: var(--color-primary);
+}
+
+.note {
+  padding: 12px 16px;
+  border-left: 4px solid var(--color-accent);
+  background: #f6f3e8;
+  font-size: 14px;
+}
+
+/* ===== Дэд цэс (5 хуудас хоорондын шилжилт) ===== */
+.about-subnav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.about-subnav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid var(--color-primary);
+  border-radius: 999px;
+  color: var(--color-primary);
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.about-subnav a:hover,
+.about-subnav a:focus-visible {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+.about-subnav a[aria-current="page"] {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* ===== 1. ЗАМНАЛ: бүтэн өргөнтэй эшлэл ===== */
+.about-quote--wide {
+  max-width: 720px;
+  margin: 48px auto 0;
+}
+
+/* ===== 2. АМЖИЛТЫН ЭЗЭД ===== */
+.medals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.medal {
+  flex: 1 1 calc(50% - 8px);
+  min-width: 0;
+  padding: 20px 12px;
+  border: 2px solid #ccc;
+  border-top-width: 10px;
+  border-radius: 12px;
+  text-align: center;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.medal:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+.medal--gold   { border-color: #c9a227; }
+.medal--silver { border-color: #aab0b8; }
+.medal--bronze { border-color: #b0713d; }
+.medal--intl   { border-color: var(--color-primary); }
+.medal__num {
+  display: block;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: var(--color-primary);
+}
+.medal__label {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+@media (min-width: 721px) {
+  .medal { flex: 1 1 0; }
+}
+
+.result-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+  margin: 16px 0 8px;
+}
+.result-filters[hidden] { display: none; }
+.result-filters__field { display: flex; flex-direction: column; gap: 4px; }
+.result-filters__field label { font-size: 14px; font-weight: bold; }
+.result-filters select { min-height: 44px; padding: 0 12px; max-width: 100%; }
+.result-filters [hidden] { display: none; }
+
+.view-switch { display: flex; }
+.view-switch__btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid var(--color-primary);
+  background: #fff;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.view-switch__btn:first-child { border-radius: 12px 0 0 12px; }
+.view-switch__btn:last-child  { border-radius: 0 12px 12px 0; border-left-width: 0; }
+.view-switch__btn[aria-pressed="true"] { background: var(--color-primary); color: #fff; }
+.view-switch__btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.result-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0 0 32px;
+  padding: 0;
+  list-style: none;
+}
+.result-card {
+  flex: 1 1 260px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-top: 8px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+  animation: card-in 0.4s ease both;
+  animation-delay: calc(var(--i, 0) * 60ms);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.result-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+.result-card--p1 { border-top-color: #c9a227; }
+.result-card--p2 { border-top-color: #aab0b8; }
+.result-card--p3 { border-top-color: #b0713d; }
+.result-group { margin-top: 24px; }
+.result-group > h3 { margin: 0 0 12px; font-size: 20px; color: var(--color-primary); }
+.result-card__who { font-weight: bold; }
+.result-card h3 { margin: 8px 0; font-size: 18px; color: var(--color-primary); }
+.result-card p { margin: 0 0 4px; font-size: 14px; max-width: none; }
+.result-card__place {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 13px;
+  font-weight: bold;
+}
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ===== 3. ШАТРЫН ЕРТӨНЦ: сэтгүүл маягийн байрлал ===== */
+.magazine {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.magazine__main { min-width: 0; }
+.magazine__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: stretch;
+  min-width: 0;
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+}
+.magazine__aside-title { margin: 0 0 4px; color: var(--color-accent); font-size: 20px; }
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.fact__big { color: var(--color-accent); font-size: 28px; font-weight: bold; line-height: 1.1; }
+@media (min-width: 1000px) {
+  .magazine { flex-direction: row; align-items: flex-start; gap: 40px; }
+  .magazine__main { flex: 1 1 0; }
+  .magazine__aside { flex: 0 0 240px; align-self: flex-start; position: sticky; top: 120px; margin-top: 32px; }
+}
+.magazine .about-section:first-child { margin-top: 32px; }
+
+.piece-explorer { margin-top: 16px; }
+.piece-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.piece-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 64px;
+  min-height: 64px;
+  padding: 6px 10px;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--color-primary);
+  font: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.piece-btn__sym { font-size: 28px; line-height: 1; }
+.piece-btn:hover { transform: translateY(-3px); }
+.piece-btn[aria-pressed="true"] { background: var(--color-primary); color: #fff; }
+.piece-btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.piece-layout { display: flex; flex-direction: column; gap: 16px; }
+.piece-layout[hidden] { display: none; }
+.chessboard {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  width: 100%;
+  max-width: 360px;
+  border: 3px solid var(--color-accent);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.sq {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  min-width: 0;
+}
+.sq--light { background: #e8d9b5; }
+.sq--dark  { background: #2d4a39; }
+.piece {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(16px, 6vw, 30px); /* cqw дэмждэггүй хөтчийн нөөц */
+  font-size: 9cqw;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 3px #000, 0 0 3px #000, 0 1px 4px rgba(0, 0, 0, 0.6);
+  animation: piece-drop 0.45s ease both;
+}
+.mark {
+  position: absolute;
+  width: 34%;
+  height: 34%;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35);
+  animation: mark-pop 0.3s ease both;
+  animation-delay: calc(var(--i, 0) * 25ms);
+}
+.mark--cap {
+  width: 84%;
+  height: 84%;
+  background: transparent;
+  border: 4px solid #d1432f;
+  box-shadow: none;
+}
+@keyframes mark-pop {
+  from { transform: scale(0); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+@keyframes piece-drop {
+  from { transform: translateY(-16px); opacity: 0; }
+  to   { transform: none; opacity: 1; }
+}
+.piece-info { min-width: 0; }
+.piece-info h3 { margin: 0 0 8px; font-size: 22px; color: var(--color-primary); }
+.piece-info p { margin: 0 0 8px; }
+.piece-info__count { font-weight: bold; color: var(--color-primary); }
+.piece-info__note { font-size: 13px; }
+@media (min-width: 721px) {
+  .piece-layout { flex-direction: row; align-items: flex-start; gap: 24px; }
+  .chessboard { flex: 0 0 320px; }
+  .piece-info { flex: 1 1 0; }
+}
+
+.history-list { margin: 0; padding: 0; list-style: none; }
+.history-list__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+  padding-left: 16px;
+  border-left: 4px solid var(--color-accent);
+}
+.history-list__tag { font-weight: bold; color: var(--color-primary); }
+.history-list__item h3 { margin: 0 0 4px; font-size: 18px; color: var(--color-primary); }
+.history-list__item p { margin: 0; }
+@media (min-width: 721px) {
+  .history-list__item { flex-direction: row; gap: 16px; }
+  .history-list__tag { flex: 0 0 110px; }
+  .history-list__item > div { flex: 1 1 0; min-width: 0; }
+}
+
+.name-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+.name-grid__item {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.name-grid__item:hover { transform: translateY(-3px); border-color: var(--color-accent); }
+.name-grid dt { font-size: 20px; font-weight: bold; color: var(--color-primary); }
+.name-grid dd { margin: 4px 0 0; font-size: 14px; }
+
+.sources ul { margin: 0; padding-left: 20px; }
+.sources li { margin-bottom: 6px; line-height: 1.6; }
+
+/* ===== 4. ШАТРЫН БОЛОВСРОЛ ===== */
+.benefit-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.benefit {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: #f6f3e8;
+  border-top: 6px solid var(--color-accent);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.benefit:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+.benefit strong { color: var(--color-primary); }
+.benefit span { font-size: 14px; }
+
+.steps[hidden] { display: none; }
+.steps__tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.steps__tab {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid var(--color-primary);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  background: #fff;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.steps__tab:hover { background: #f6f3e8; }
+.steps__tab[aria-selected="true"] { background: var(--color-primary); color: #fff; }
+.steps__tab:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.steps__panel {
+  padding: 20px;
+  border: 2px solid var(--color-primary);
+  border-radius: 0 12px 12px 12px;
+  background: #fff;
+}
+.steps__panel.is-changing { animation: fade-up 0.35s ease both; }
+.steps__panel h3 { margin: 4px 0 8px; font-size: 22px; color: var(--color-primary); }
+.steps__panel h4 { margin: 16px 0 4px; font-size: 16px; color: var(--color-primary); }
+.steps__panel p { margin: 0 0 8px; max-width: none; }
+.steps__panel ul { margin: 0; padding-left: 20px; line-height: 1.7; }
+.steps__num { font-size: 13px; font-weight: bold; color: var(--color-accent); }
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.faq__item { border-bottom: 1px solid #ccc; }
+.faq__heading { margin: 0; font-size: inherit; }
+.faq__q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 4px;
+  border: 0;
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+.faq__q:hover { color: #7a5f00; }
+.faq__q:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.faq__icon {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  text-align: center;
+  line-height: 28px;
+  transition: transform 0.3s ease;
+}
+.faq__item.is-open .faq__icon { transform: rotate(180deg); }
+.faq__a {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.3s ease, visibility 0.3s;
+}
+.faq__item.is-open .faq__a { grid-template-rows: 1fr; visibility: visible; }
+.faq__a-inner { overflow: hidden; }
+.faq__a-inner p { margin: 0; padding: 0 4px 16px; max-width: none; }
+
+/* ===== 5. ШАТРЫН ҮНЭ ЦЭН ===== */
+.statement {
+  margin-top: 32px;
+  padding: 32px 20px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+}
+.statement__label {
+  margin: 0 0 12px;
+  color: var(--color-accent);
+  font-size: 14px;
+  font-weight: bold;
+}
+.statement__lead {
+  margin: 0 0 16px;
+  font-size: clamp(20px, 4.5vw, 30px);
+  line-height: 1.4;
+  color: #fff;
+}
+.statement__text { margin: 0; max-width: 760px; line-height: 1.7; }
+@media (min-width: 721px) {
+  .statement { padding: 48px 40px; }
+}
+
+.value-picker { display: flex; flex-direction: column; gap: 16px; }
+.value-picker__tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.value-picker__panels { min-width: 0; }
+.value-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.value-tab__num { color: var(--color-accent); }
+.value-tab:hover { transform: translateX(4px); }
+.value-tab[aria-selected="true"] { background: var(--color-primary); color: #fff; }
+.value-tab:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.value-item {
+  padding: 24px;
+  border: 2px solid var(--color-accent);
+  border-radius: 12px;
+  background: #fff;
+}
+.value-item[hidden] { display: none; }
+.value-item.is-shown { animation: fade-up 0.35s ease both; }
+.value-item::before {
+  content: attr(data-num);
+  display: block;
+  margin-bottom: 8px;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--color-accent);
+}
+.value-item h3 { margin: 0 0 8px; font-size: 24px; color: var(--color-primary); }
+.value-item p { margin: 0; font-size: 18px; line-height: 1.7; max-width: none; }
+.value-picker:not(.js) .value-item { margin-bottom: 16px; }
+@media (min-width: 721px) {
+  .value-picker.js { flex-direction: row; align-items: flex-start; gap: 24px; }
+  .value-picker__tabs { flex: 0 0 240px; flex-direction: column; flex-wrap: nowrap; }
+  .value-picker__panels { flex: 1 1 0; }
+}
+
+.quality-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+.quality {
+  flex: 1 1 160px;
+  min-width: 0;
+  padding: 20px 16px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+.quality h3 { margin: 8px 0; font-size: 18px; color: var(--color-primary); transition: color 0.25s ease; }
+.quality p { margin: 0; font-size: 14px; max-width: none; }
+.quality__icon {
+  display: inline-block;
+  font-size: 40px;
+  line-height: 1;
+  color: var(--color-accent);
+  transition: transform 0.4s ease;
+}
+.quality:hover,
+.quality:focus-within {
+  transform: translateY(-6px);
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+.quality:hover h3 { color: #fff; }
+.quality:hover .quality__icon { transform: rotate(-14deg) scale(1.15); }
+
+@media (prefers-reduced-motion: reduce) {
+  .about-subnav a, .medal, .view-switch__btn, .result-card,
+  .piece-btn, .piece, .mark, .name-grid__item, .benefit, .steps__tab,
+  .steps__panel.is-changing, .faq__icon, .faq__a, .value-tab,
+  .value-item.is-shown, .quality, .quality h3, .quality__icon {
+    animation: none;
+    transition: none;
+  }
+  .about-subnav a:hover, .medal:hover, .result-card:hover,
+  .piece-btn:hover, .name-grid__item:hover, .benefit:hover, .value-tab:hover,
+  .quality:hover, .quality:focus-within {
+    transform: none;
+  }
+  .statement.reveal { opacity: 1; transform: none; }
+}
+
+/* Байр, огноо баганыг нэг мөрөнд барина (өргөн дэлгэц дээр) */
+@media (min-width: 721px) {
+  #result-view td[data-label="Байр"],
+  #result-view td[data-label="Огноо"] { white-space: nowrap; }
+}
+
+.about-section h2.medals-title { margin-top: 48px; }
+/* Шүүлтүүрийн цэвэрлэх товч, JS унтарсан үеийн тэмдэглэл */
+.result-filters__reset { align-self: flex-end; min-height: 44px; }

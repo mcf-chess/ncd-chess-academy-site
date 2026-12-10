@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бүртгэлийн заавар | NCD Chess Academy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d4a937'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='central' font-size='42' fill='%231f3328'%3E%E2%99%9E%EF%B8%8E%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/sumiya.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="reg-page">
+
+        <header class="reg-hero">
+            <span class="reg-piece p1" aria-hidden="true">&#9820;&#xFE0E;</span>
+            <span class="reg-piece p2" aria-hidden="true">&#9819;&#xFE0E;</span>
+            <span class="reg-piece p3" aria-hidden="true">&#9821;&#xFE0E;</span>
+            <span class="reg-piece p4" aria-hidden="true">&#9823;&#xFE0E;</span>
+
+            <div class="reg-brand">
+                <span class="reg-brand-mark" aria-hidden="true">&#9822;&#xFE0E;</span>
+                <span class="reg-brand-name">NCD <b>Chess</b> Academy</span>
+            </div>
+
+            <h1>Бүртгэлийн заавар</h1>
+            <p>Хэдхэн алхмаар манай академийн сурагч болоорой.</p>
+
+            <nav class="reg-tabs" aria-label="Бүртгэлийн хэсэг">
+                <a href="../burtgel-zaavar/index.html" class="active" aria-current="page">Заавар</a>
+                <a href="../turvshin/index.html">Түвшин</a>
+                <a href="../burtgel/index.html">Бүртгэл</a>
+                <a href="../tugeemel-asuult/index.html">Асуулт</a>
+            </nav>
+        </header>
+
+        <section class="reg-card">
+            <h2 class="reg-title">Бүртгүүлэх 4 алхам</h2>
+            <ol class="z-steps">
+                <li>
+                    <span class="z-num">1</span>
+                    <div>
+                        <h3>Түвшнээ сонгох</h3>
+                        <p>Өөрийн мэдлэгт тохирох түвшнийг <a href="../turvshin/index.html">Түвшин ба хөтөлбөр</a> хуудаснаас харна уу.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="z-num">2</span>
+                    <div>
+                        <h3>Маягт бөглөх</h3>
+                        <p>Сурагчийн нэр, нас, утас болон хичээлийн цагаа сонгоно.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="z-num">3</span>
+                    <div>
+                        <h3>Илгээх</h3>
+                        <p>"Бүртгүүлэх" товч дарахад мэдээлэл сервер дээр хадгалагдана.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="z-num">4</span>
+                    <div>
+                        <h3>Холбоо барих</h3>
+                        <p>Багш тантай утсаар холбогдож хичээлийн хуваарийг танилцуулна.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Танхим vs Онлайн харьцуулалт -->
+        <section class="reg-card wide reveal">
+            <h2 class="reg-title">Аль хэлбэрээр суралцмаар байна?</h2>
+            <p class="reg-lead">Сонголтоо дарж харьцуулаарай.</p>
+
+            <div class="vs">
+                <article class="vs-opt a">
+                    <img src="img/tanhim.svg" alt="Танхимд ширээний ард шатар тоглож буй хоёр хүн">
+                    <h3>Танхимын хичээл</h3>
+                    <p>Багштай нүүр тулан, бусад сурагчтай бодит хөлөг дээр тоглоно.</p>
+                    <button id="btnA" class="reg-btn green">Танхимыг сонгох</button>
+                    <p class="vs-count">Сонголт: <b id="countA">0</b></p>
+                </article>
+
+                <div class="vs-badge" aria-hidden="true">VS</div>
+
+                <article class="vs-opt b">
+                    <img src="img/online.svg" alt="Зөөврийн компьютерийн дэлгэц дээрх шатрын хөлөг">
+                    <h3>Онлайн хичээл</h3>
+                    <p>Гэрээсээ, өөрт тохирох цагтаа компьютерээр суралцана.</p>
+                    <button id="btnB" class="reg-btn">Онлайныг сонгох</button>
+                    <p class="vs-count">Сонголт: <b id="countB">0</b></p>
+                </article>
+            </div>
+
+            <div class="vs-bar" aria-hidden="true">
+                <div id="barA" class="vs-bar-a"></div>
+                <div id="barB" class="vs-bar-b"></div>
+            </div>
+            <div class="vs-legend" aria-live="polite">
+                <span class="a">Танхим <b id="percentA">50%</b></span>
+                <span class="b">Онлайн <b id="percentB">50%</b></span>
+            </div>
+
+            <div class="vs-footer">
+                <p>Нийт сонголт: <b id="total">0</b></p>
+                <button id="reset" class="reg-btn ghost">↺ Дахин эхлүүлэх</button>
+            </div>
+            <p class="vs-note">Энэ тоо зөвхөн таны хуудсанд түр хадгалагдах бөгөөд хуудсыг дахин ачаалахад тэглэгдэнэ. Олон хэрэглэгчийн бодит санал асуулга биш.</p>
+        </section>
+
+        <section class="reg-card reveal">
+            <h2 class="reg-title">Шаардлага</h2>
+            <ul class="z-req">
+                <li>4-өөс дээш настай байх</li>
+                <li>Утасны дугаар 8 оронтой байх</li>
+                <li>Хүүхэд бол эцэг/эхийн нэрийг оруулах</li>
+            </ul>
+            <div class="reg-cta">
+                <a href="../burtgel/index.html" class="reg-btn">Бүртгүүлэх →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../../assets/js/layout.js" data-base="../../"></script>
+    <script src="../assets/sumiya.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

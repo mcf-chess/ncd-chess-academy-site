@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Түгээмэл асуулт | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Amaraa.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container coach-page">
+
+        <nav class="journey" aria-label="Багш сонгох алхмууд">
+            <ol>
+                <li><a href="Amaraa.html"><span class="j-num">1</span><span class="j-text"><b>Багш нар</b><small>Түвшнээрээ шүүх</small></span></a></li>
+                <li><a href="coach.html" data-keep="coach"><span class="j-num">2</span><span class="j-text"><b>Танилцах</b><small>Туршлагыг нь харах</small></span></a></li>
+                <li><a href="lesson-format.html" data-keep="coach"><span class="j-num">3</span><span class="j-text"><b>Хэлбэр</b><small>Хувийн эсвэл бүлэг</small></span></a></li>
+                <li><a href="ask-coach.html" data-keep="coach,format"><span class="j-num">4</span><span class="j-text"><b>Асуух</b><small>Багшаас асуух</small></span></a></li>
+                <li><a href="faq.html" aria-current="step"><span class="j-num">5</span><span class="j-text"><b>Тусламж</b><small>Түгээмэл асуулт</small></span></a></li>
+            </ol>
+        </nav>
+
+        <header class="page-head">
+            <p class="coach-eyebrow">БАГШ, COACH</p>
+            <h1 class="page-title">Түгээмэл асуулт</h1>
+            <p class="coach-intro">Багш сонгох, хичээлийн талаар хамгийн их асуудаг асуултын хариултыг эндээс хайгаарай.</p>
+        </header>
+
+        <div class="faq-layout">
+            <nav class="faq-toc card" aria-label="Асуултын бүлгүүд">
+                <h2>Бүлгүүд</h2>
+                <ol>
+                    <li><a href="#choose">Багш сонгох</a></li>
+                    <li><a href="#lessons">Хичээл</a></li>
+                    <li><a href="#other">Төлбөр ба бусад</a></li>
+                </ol>
+            </nav>
+
+            <div class="faq-groups">
+                <div class="faq-search">
+                    <label for="faq-query">Асуултаас хайх</label>
+                    <input id="faq-query" type="search" placeholder="Жишээ: онлайн, цол, хэл" autocomplete="off">
+                    <p id="faq-count" class="muted" aria-live="polite"></p>
+                </div>
+                <div id="faq-empty" class="status status-empty" hidden>
+                    Тохирох асуулт олдсонгүй. <a href="ask-coach.html">Багшаас шууд асуугаарай.</a>
+                </div>
+                <section id="choose" class="faq-group">
+                    <h2>Багш сонгох</h2>
+                <details class="faq-item" open>
+                    <summary>Багшаа хэрхэн сонгох вэ?</summary>
+                    <div class="faq-answer">
+                        <p>Эхлээд өөрийн түвшинг тодорхойлоод, багшийн <b>заах түвшинтэй</b> тааруулна:</p>
+                        <ul>
+                            <li><b>Анхан шат:</b> Филипп Рудовский</li>
+                            <li><b>Дунд шат:</b> Эрдэм Дашибалов, Филипп Рудовский</li>
+                            <li><b>Ахисан шат:</b> Алтан-Өлзийн Энхтуул, Пүрэвийн Жигжидсүрэн, Жамсаран Цыдыпов</li>
+                        </ul>
+                        <p>Багш бүрийн дэлгэрэнгүйг <a href="Amaraa.html#coaches">Багш нар</a> хуудаснаас харна уу.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Түвшингээ мэдэхгүй бол яах вэ?</summary>
+                    <div class="faq-answer">
+                        <p><a href="ask-coach.html">Багшаас асуух</a> хуудсаар асуулт илгээхдээ сэдвээс
+                        <b>"Түвшин тодорхойлох"</b>-ыг сонгоорой. Өөрийн тоглолтын туршлагаа товч бичвэл
+                        тохирох багшийг санал болгоход хялбар болно.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Багш нарын цол юу гэсэн үг вэ?</summary>
+                    <div class="faq-answer">
+                        <p>Олон улсын шатрын холбоо (ФИДЕ) тамирчдад рейтинг, амжилтаар нь цол олгодог.</p>
+                        <dl class="term-list">
+                            <div><dt>GM</dt><dd>Их мастер. ФИДЕ-ийн хамгийн дээд цол.</dd></div>
+                            <div><dt>WGM</dt><dd>Эмэгтэй их мастер.</dd></div>
+                            <div><dt>IM</dt><dd>Олон улсын мастер.</dd></div>
+                            <div><dt>FM</dt><dd>ФИДЕ мастер.</dd></div>
+                        </dl>
+                    </div>
+                </details>
+                </section>
+
+                <section id="lessons" class="faq-group">
+                    <h2>Хичээл</h2>
+                <details class="faq-item">
+                    <summary>Хувийн ба бүлгийн хичээл ямар ялгаатай вэ?</summary>
+                    <div class="faq-answer">
+                        <p><b>Хувийн хичээлд</b> багш зөвхөн танд анхаарч, сул талыг тань тусгайлан засна.
+                        <b>Бүлгийн хичээлд</b> хэд хэдэн сурагч хамтдаа хичээллэж, хоорондоо тоглон дадлага хийнэ.
+                        Хоёрыг харьцуулж <a href="lesson-format.html">Хичээлийн хэлбэр</a> хуудсанд санал өгч болно.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Онлайн хичээл заадаг багш бий юу?</summary>
+                    <div class="faq-answer">
+                        <p>Бий. Аль багш онлайн хичээл заадгийг <a href="ask-coach.html">Багшаас асуух</a> хуудасны
+                        хүснэгтийн <b>"Онлайн хичээл"</b> баганаас харна уу. Жишээлбэл, Алтан-Өлзийн Энхтуул багш
+                        гадаадын академи, шигшээ багуудад цахимаар хичээл зааж байсан туршлагатай.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Ямар хэлээр хичээл заадаг вэ?</summary>
+                    <div class="faq-answer">
+                        <p>Эрдэм Дашибалов багш орос, англи, солонгос, Филипп Рудовский багш орос, англи хэлээр
+                        чөлөөтэй харилцдаг. Бусад багшийн хувьд <a href="ask-coach.html">асуултаар</a> тодруулна уу.</p>
+                    </div>
+                </details>
+                </section>
+
+                <section id="other" class="faq-group">
+                    <h2>Төлбөр ба бусад</h2>
+                <details class="faq-item">
+                    <summary>Төлбөр, хичээлийн цагийг хаанаас харах вэ?</summary>
+                    <div class="faq-answer">
+                        <p>Хичээлийн төлбөр болон цагийн хуваарийг сайтын үндсэн цэсний холбогдох хуудсуудаас харна уу.
+                        Энэ хэсэгт зөвхөн багш нарын мэдээлэл байрладаг.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Илгээсэн асуулт минь хадгалагдах уу?</summary>
+                    <div class="faq-answer">
+                        <p>Үгүй. Одоогийн хувилбарт асуултын маягт туршилтын сервер рүү илгээгддэг бөгөөд сервер
+                        асуултыг шалгаад хариу буцаадаг ч <b>хадгалдаггүй</b>. Бодит хадгалалт хэрэгжээгүй байна.</p>
+                    </div>
+                </details>
+                </section>
+
+                <aside class="faq-cta card">
+                    <h2>Хариултаа олсонгүй юу?</h2>
+                    <p>Сонирхсон багшдаа асуултаа шууд илгээгээрэй.</p>
+                    <a class="btn btn-primary" href="ask-coach.html">Багшаас асуух</a>
+                </aside>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/journey.js"></script>
+    <script src="js/tools.js"></script>
+    <script src="js/faq.js"></script>
+
+</body>
+</html>

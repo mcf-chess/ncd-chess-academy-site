@@ -1,0 +1,356 @@
+.reg-page {
+  padding: 0 16px 60px;
+  background: var(--color-bg, #f5f3ee);
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--color-text, #26332b);
+  box-sizing: border-box;
+  overflow-x: clip;
+}
+
+.reg-page *,
+.reg-page *::before,
+.reg-page *::after {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+/* ---------- Hero ---------- */
+.reg-hero {
+  position: relative;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 44px 32px 96px;
+  text-align: center;
+  color: var(--color-surface, #fff);
+  background:
+    repeating-conic-gradient(rgba(255,255,255,0.06) 0% 25%, transparent 0% 50%) 0 0 / 56px 56px,
+    linear-gradient(135deg, var(--color-primary, #2f4a3a) 0%, var(--color-primary-dark, #1f3328) 100%);
+  border-radius: 0 0 28px 28px;
+  overflow: hidden;
+  animation: heroIn 0.8s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.reg-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-conic-gradient(rgba(255,255,255,0.05) 0% 25%, transparent 0% 50%) 0 0 / 56px 56px;
+  animation: boardDrift 24s linear infinite;
+  pointer-events: none;
+}
+
+/* Hero-ийн дээгүүр гүйх алтан гэрлийн туяа */
+.reg-hero::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(100deg, transparent, rgba(212,169,55,0.18), transparent);
+  transform: rotate(12deg);
+  animation: heroSweep 7s 1.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.reg-piece {
+  position: absolute;
+  font-size: 54px;
+  line-height: 1;
+  color: rgba(255,255,255,0.12);
+  pointer-events: none;
+  user-select: none;
+  animation: floatPiece 7s ease-in-out infinite;
+}
+.reg-piece.p1 { left: 6%;  top: 22%; }
+.reg-piece.p2 { right: 7%; top: 18%; font-size: 70px; animation-delay: -2s; }
+.reg-piece.p3 { left: 16%; bottom: 20%; font-size: 40px; animation-delay: -4s; }
+.reg-piece.p4 { right: 18%; bottom: 24%; font-size: 44px; animation-delay: -1s; }
+
+.reg-hero > *:not(.reg-piece) { position: relative; z-index: 1; }
+
+.reg-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  transform-origin: 50% 90%;
+  animation: knightIn 0.9s 0.2s cubic-bezier(.3,1.4,.5,1) both;
+}
+
+.reg-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--color-accent, #d4a937);
+  color: var(--color-primary-dark, #1f3328);
+  font-size: 36px;
+  line-height: 1;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  animation: markGlow 3s 1.2s ease-in-out infinite;
+}
+
+.reg-brand-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-align: left;
+}
+.reg-brand-name b { color: var(--color-accent, #d4a937); }
+
+.reg-hero h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  animation: riseIn 0.7s 0.45s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.reg-hero p {
+  margin: 0;
+  font-size: 16px;
+  opacity: 0.85;
+  animation: riseIn 0.7s 0.55s cubic-bezier(.2,.8,.2,1) both;
+}
+
+/* ---------- Хэсгийн табууд (5 хуудсын хооронд шилжих) ---------- */
+.reg-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 22px;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  animation: riseIn 0.7s 0.65s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.reg-tabs a {
+  position: relative;
+  padding: 8px 16px;
+  border-radius: 999px;
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.25s, color 0.25s, transform 0.2s;
+}
+.reg-tabs a:hover { background: rgba(255,255,255,0.12); color: #fff; transform: translateY(-1px); }
+.reg-tabs a.active {
+  background: var(--color-accent, #d4a937);
+  color: var(--color-primary-dark, #1f3328);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+.reg-tabs a:focus-visible { outline: 3px solid var(--color-accent, #d4a937); outline-offset: 2px; }
+
+/* ---------- Карт ---------- */
+.reg-card {
+  position: relative;
+  max-width: 720px;
+  margin: -56px auto 0;
+  padding: 36px 40px 40px;
+  background: var(--color-surface, #fff);
+  border-radius: var(--radius, 18px);
+  box-shadow: var(--shadow, 0 12px 40px rgba(31, 51, 40, 0.15));
+  animation: cardIn 0.8s 0.65s cubic-bezier(.2,.8,.2,1) both;
+}
+
+/* Дараагийн картууд hero-той давхцахгүй */
+.reg-card + .reg-card {
+  margin-top: 28px;
+  animation: none;
+}
+
+.reg-card.wide { max-width: 800px; }
+
+/* Хэсгийн гарчиг: доорх алтан зураас гүйж гарна */
+.reg-title {
+  position: relative;
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--color-primary, #2f4a3a);
+}
+.reg-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-accent, #d4a937);
+  transform-origin: left;
+  animation: lineGrow 0.8s 0.3s cubic-bezier(.2,.8,.2,1) both;
+}
+.reg-lead { margin: -8px 0 22px; color: color-mix(in srgb, var(--color-text, #26332b) 70%, transparent); }
+
+/* ---------- Товч ---------- */
+.reg-btn {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  margin-top: 6px;
+  padding: 15px 32px;
+  border: none;
+  border-radius: var(--radius, 12px);
+  background: linear-gradient(
+    135deg,
+    var(--color-accent, #d4a937) 0%,
+    color-mix(in srgb, var(--color-accent, #d4a937) 70%, white) 100%
+  );
+  color: var(--color-primary-dark, #1f3328);
+  font-size: 17px;
+  font-weight: 800;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--color-accent, #d4a937) 40%, transparent);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+/* Гялбаа */
+.reg-btn::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -80%;
+  width: 50%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,0.55), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s;
+}
+.reg-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px color-mix(in srgb, var(--color-accent, #d4a937) 50%, transparent);
+}
+.reg-btn:hover::after { left: 130%; }
+.reg-btn:active { transform: translateY(0); }
+.reg-btn:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-accent, #d4a937) 60%, transparent);
+  outline-offset: 2px;
+}
+.reg-btn:disabled { opacity: 0.7; cursor: wait; transform: none; }
+
+/* Ногоон хувилбар */
+.reg-btn.green {
+  background: linear-gradient(135deg, var(--color-primary, #2f4a3a), var(--color-primary-dark, #1f3328));
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(31, 51, 40, 0.3);
+}
+/* Хүрээтэй хувилбар */
+.reg-btn.ghost {
+  background: transparent;
+  color: var(--color-primary, #2f4a3a);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--color-primary, #2f4a3a) 25%, transparent);
+}
+.reg-btn.ghost:hover { background: color-mix(in srgb, var(--color-primary, #2f4a3a) 6%, transparent); }
+
+.reg-cta { text-align: center; margin-top: 28px; }
+
+/* ---------- Мессеж ба төлвүүд ---------- */
+.reg-msg {
+  padding: 14px 16px;
+  border-radius: var(--radius, 10px);
+  font-size: 15px;
+  font-weight: 600;
+  animation: riseIn 0.4s cubic-bezier(.2,.8,.2,1) both;
+}
+.reg-msg.loading { background: #f1efe8; color: #5b6b61; }
+.reg-msg.success { background: #e3f1e7; color: #24613a; border: 1.5px solid #9cc9aa; }
+.reg-msg.error {
+  background: #fbe9e7;
+  color: #a3352c;
+  border: 1.5px solid #e6a59f;
+  animation: riseIn 0.4s both, shake 0.35s 0.4s;
+}
+
+/* Ачаалж буй / хоосон / алдаатай төлөв */
+.reg-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 32px 16px;
+  text-align: center;
+  color: color-mix(in srgb, var(--color-text, #26332b) 65%, transparent);
+  animation: riseIn 0.4s both;
+}
+.reg-state.error { color: #a3352c; }
+.reg-state .icon { font-size: 34px; line-height: 1; opacity: 0.6; }
+
+/* Ачаалах дүрс: морь L хэлбэрээр үсэрнэ */
+.reg-loader {
+  font-size: 34px;
+  line-height: 1;
+  color: var(--color-primary, #2f4a3a);
+  animation: knightHop 1.2s ease-in-out infinite;
+}
+
+/* ---------- Scroll хийхэд гарч ирэх ---------- */
+.js-reveal .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(.2,.8,.2,1), transform 0.7s cubic-bezier(.2,.8,.2,1);
+}
+.js-reveal .reveal.is-visible { opacity: 1; transform: none; }
+.js-reveal .reveal .reg-title::after { animation: none; transform: scaleX(0); transition: transform 0.8s 0.3s; }
+.js-reveal .reveal.is-visible .reg-title::after { transform: scaleX(1); }
+
+/* ---------- Keyframes ---------- */
+@keyframes heroIn    { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: none; } }
+@keyframes riseIn    { from { opacity: 0; transform: translateY(16px); }  to { opacity: 1; transform: none; } }
+@keyframes cardIn    { from { opacity: 0; transform: translateY(40px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes knightIn {
+  0%   { opacity: 0; transform: translateY(-30px) rotate(-25deg) scale(.6); }
+  60%  { opacity: 1; transform: translateY(0) rotate(8deg) scale(1.08); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes floatPiece { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-14px) rotate(4deg); } }
+@keyframes boardDrift { to { background-position: 56px 56px; } }
+@keyframes shake      { 0%,100% { transform: none; } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes heroSweep  { 0% { left: -60%; } 40%, 100% { left: 130%; } }
+@keyframes markGlow {
+  0%, 100% { box-shadow: 0 6px 16px rgba(0,0,0,0.25), 0 0 0 0 rgba(212,169,55,0.5); }
+  50%      { box-shadow: 0 6px 16px rgba(0,0,0,0.25), 0 0 0 10px rgba(212,169,55,0); }
+}
+@keyframes lineGrow   { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes knightHop {
+  0%   { transform: translate(0, 0); }
+  30%  { transform: translate(0, -18px); }
+  60%  { transform: translate(14px, -18px) rotate(10deg); }
+  100% { transform: translate(0, 0); }
+}
+@keyframes popIn {
+  0%   { opacity: 0; transform: scale(.4); }
+  70%  { opacity: 1; transform: scale(1.12); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- Хөдөлгөөн багасгахыг хүссэн хэрэглэгчид ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .reg-page *, .reg-page *::before, .reg-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .js-reveal .reveal { opacity: 1; transform: none; }
+  .js-reveal .reveal .reg-title::after { transform: none; }
+}
+
+/* ---------- Гар утас ---------- */
+@media (max-width: 640px) {
+  .reg-hero { padding: 32px 20px 84px; border-radius: 0 0 20px 20px; }
+  .reg-hero h1 { font-size: 24px; }
+  .reg-brand-mark { width: 50px; height: 50px; font-size: 30px; }
+  .reg-brand-name { font-size: 19px; }
+  .reg-piece.p3, .reg-piece.p4 { display: none; }
+  .reg-card { padding: 24px 20px 28px; }
+  .reg-tabs a { padding: 7px 12px; font-size: 13px; }
+  .reg-title { font-size: 19px; }
+  .reg-cta .reg-btn { display: block; }
+}

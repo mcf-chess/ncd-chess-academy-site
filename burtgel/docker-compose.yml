@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+    environment:
+      DB_HOST: host.docker.internal
+      DB_PORT: 3307
+      DB_USER: ncd
+      DB_PASS: ncd123
+      DB_NAME: ncd_chess

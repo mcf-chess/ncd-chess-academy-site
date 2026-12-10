@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NCD Chess Academy-ийн тэмцээний амжилт, эзэлсэн байрын хураангуй.">
+    <title>Амжилтын эзэд | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Enkhbileg.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="container about-page">
+        <h1 class="page-title">Амжилтын эзэд</h1>
+
+        <nav class="about-subnav" aria-label="Бидний тухай хэсгүүд">
+            <ul>
+                <li><a href="Enkhbileg.html">Бидний замнал</a></li>
+                <li><a href="Enkhbileg-amjilt.html" aria-current="page">Амжилтын эзэд</a></li>
+                <li><a href="Enkhbileg-ertunts.html">Шатрын ертөнц</a></li>
+                <li><a href="Enkhbileg-bolovsrol.html">Шатрын боловсрол</a></li>
+                <li><a href="Enkhbileg-une-tsen.html">Шатрын үнэ цэн</a></li>
+            </ul>
+        </nav>
+
+        <!-- БИДНИЙ АМЖИЛТ: медалийн хураангуй (JSON-оос тооцно) -->
+        <section class="about-section" id="amjilt">
+            <h2>Бидний амжилт</h2>
+            <p class="about-lead">
+                Бидний хувьд амжилт гэдэг нь зөвхөн тэмцээнээс хүртсэн
+                медаль бус, харин суралцагч бүрийн гаргасан ахиц дэвшил,
+                эзэмшсэн мэдлэг, өөрийгөө хөгжүүлсэн алхам бүр юм.
+            </p>
+
+            <h2 class="medals-title">Эзэлсэн байрын хураангуй</h2>
+            <div class="medals" id="medal-summary">
+                <div class="medal medal--gold"><span class="medal__num" data-medal="1">–</span><span class="medal__label">1-р байр</span></div>
+                <div class="medal medal--silver"><span class="medal__num" data-medal="2">–</span><span class="medal__label">2-р байр</span></div>
+                <div class="medal medal--bronze"><span class="medal__num" data-medal="3">–</span><span class="medal__label">3-р байр</span></div>
+                <div class="medal medal--intl"><span class="medal__num" data-medal="intl">–</span><span class="medal__label">Олон улсын тэмцээний медаль</span></div>
+            </div>
+        </section>
+
+        <!-- ТЭМЦЭЭНИЙ ҮР ДҮН: fetch GET + JSON -->
+        <section class="about-section" id="hutulbur">
+            <h2>Тэмцээний үр дүн</h2>
+
+            <div id="result-info"></div>
+            <noscript><p class="note">Тэмцээний үр дүнг харуулахад JavaScript шаардлагатай. Хөтөч дээрээ JavaScript-ийг идэвхжүүлнэ үү.</p></noscript>
+
+            <form id="result-filters" class="result-filters" aria-label="Тэмцээний шүүлтүүр" hidden>
+                <div class="result-filters__field">
+                    <label for="filter-category">Ангилал</label>
+                    <select id="filter-category"></select>
+                </div>
+                <div class="result-filters__field">
+                    <label for="filter-place">Эзэлсэн байр</label>
+                    <select id="filter-place">
+                        <option value="">Бүх байр</option>
+                        <option value="1">1-р байр</option>
+                        <option value="2">2-р байр</option>
+                        <option value="3">3-р байр</option>
+                    </select>
+                </div>
+                <div class="result-filters__field">
+                    <label for="filter-level">Түвшин</label>
+                    <select id="filter-level">
+                        <option value="">Бүх түвшин</option>
+                        <option value="intl">Олон улсын</option>
+                        <option value="local">Улсын</option>
+                    </select>
+                </div>
+                <div class="view-switch" role="group" aria-label="Харагдах хэлбэр">
+                    <button type="button" class="view-switch__btn" id="view-table" aria-pressed="true">Хүснэгт</button>
+                    <button type="button" class="view-switch__btn" id="view-cards" aria-pressed="false">Карт</button>
+                </div>
+                <div class="result-filters__field" id="sort-field" hidden>
+                    <label for="sort-select">Эрэмбэ</label>
+                    <select id="sort-select">
+                        <option value="date:-1">Огноо: шинэ нь эхэнд</option>
+                        <option value="date:1">Огноо: хуучин нь эхэнд</option>
+                        <option value="place:1">Байр: өндөр нь эхэнд</option>
+                        <option value="participants:-1">Оролцогч: олон нь эхэнд</option>
+                    </select>
+                </div>
+                <button type="reset" class="view-switch__btn result-filters__reset">Шүүлтүүр цэвэрлэх</button>
+            </form>
+
+            <div id="result-status" role="status" aria-live="polite"></div>
+            <div id="result-view"></div>
+            <div id="result-announce" class="sr-only" role="status" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/amjilt.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Төлбөр, сургалтын цаг | NCD Chess Academy</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="Nandia.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Төлбөр, сургалтын цаг</h1>
+      <p>NCD Chess Academy нь суралцагчдын нас, мэдлэгийн түвшинд тохируулан шатрын сургалт явуулдаг.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <nav aria-label="Төлбөр, цагийн хэсгүүд">
+      <ul class="subnav">
+        <li><a href="#tolbor">Төлбөр</a></li>
+        <li><a href="#huvaari">Цагийн хуваарь</a></li>
+        <li><a href="#zaavar">Төлбөр төлөх заавар</a></li>
+        <li><a href="#hungulult">Хөнгөлөлт, нөхцөл</a></li>
+        <li><a href="#batalgaajuulah">Төлбөр баталгаажуулах</a></li>
+      </ul>
+    </nav>
+
+    <section class="panel" id="tolbor" aria-labelledby="h-tolbor">
+      <h2 id="h-tolbor">Сургалтын төлбөр</h2>
+      <div class="price-list">
+        <div class="card price-card">
+          <h3>Анхан шат</h3>
+          <p class="price">150,000₮</p>
+          <p>Сарын төлбөр</p>
+          <p>7 хоногт 3 удаа</p>
+        </div>
+        <div class="card price-card">
+          <h3>Дунд шат</h3>
+          <p class="price">180,000₮</p>
+          <p>Сарын төлбөр</p>
+          <p>7 хоногт 3 удаа</p>
+        </div>
+        <div class="card price-card">
+          <h3>Ахисан шат</h3>
+          <p class="price">220,000₮</p>
+          <p>Сарын төлбөр</p>
+          <p>7 хоногт 3 удаа</p>
+        </div>
+      </div>
+
+      <div class="card calc" id="calc">
+        <h3>Төлбөр бодох</h3>
+        <div class="calc-row">
+          <div class="field">
+            <label for="calc-plan">Түвшин</label>
+            <select id="calc-plan">
+              <option value="">Сонгоно уу</option>
+              <option value="150000">Анхан шат</option>
+              <option value="180000">Дунд шат</option>
+              <option value="220000">Ахисан шат</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="calc-months">Төлөх хугацаа</label>
+            <select id="calc-months">
+              <option value="1">1 сар</option>
+              <option value="3">3 сар (урьдчилж)</option>
+            </select>
+          </div>
+        </div>
+        <label class="calc-check"><input type="checkbox" id="calc-second"> Нэг гэр бүлээс хоёр дахь хүүхэд</label>
+        <p class="calc-result" id="calc-result" aria-live="polite">Түвшнээ сонгоод төлөх дүнгээ харна уу.</p>
+      </div>
+
+      <div class="card payment-note">
+        <h3>Нэмэлт мэдээлэл</h3>
+        <ul>
+          <li>Сургалтын төлбөрийг сар бүр төлнө.</li>
+          <li>Сургалтын хуваарьт өөрчлөлт орж болно.</li>
+          <li>Бүртгэлээ урьдчилан баталгаажуулна.</li>
+        </ul>
+        <a href="../burtgel/burtgel/index.html" class="btn">Бүртгүүлэх</a>
+      </div>
+    </section>
+
+    <section class="panel" id="huvaari" aria-labelledby="h-huvaari">
+      <h2 id="h-huvaari">Сургалтын хуваарь</h2>
+      <p class="lead">Түвшин бүрийн хичээл долоо хоногт 3 удаа, 90 минут үргэлжилнэ.</p>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Долоо хоногийн хичээлийн хуваарь">
+        <table>
+          <caption>Долоо хоногийн хичээлийн хуваарь</caption>
+          <thead>
+            <tr>
+              <th scope="col">Түвшин</th>
+              <th scope="col">Даваа</th>
+              <th scope="col">Мягмар</th>
+              <th scope="col">Лхагва</th>
+              <th scope="col">Пүрэв</th>
+              <th scope="col">Баасан</th>
+              <th scope="col">Бямба</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Анхан шат</th><td>10:00–11:30</td><td>–</td><td>10:00–11:30</td><td>–</td><td>10:00–11:30</td><td>–</td></tr>
+            <tr><th scope="row">Дунд шат</th><td>–</td><td>14:00–15:30</td><td>–</td><td>14:00–15:30</td><td>–</td><td>14:00–15:30</td></tr>
+            <tr><th scope="row">Ахисан шат</th><td>16:00–17:30</td><td>–</td><td>16:00–17:30</td><td>–</td><td>16:00–17:30</td><td>–</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="zaavar" aria-labelledby="h-zaavar">
+      <h2 id="h-zaavar">Төлбөр төлөх заавар</h2>
+      <p class="lead">Төлбөрийг дөрвөн алхамаар хийнэ. Асуулт гарвал доорх хариултыг үзнэ үү.</p>
+
+      <h3>Төлбөр төлөх алхмууд</h3>
+      <ol class="steps">
+        <li class="card"><h4>Багцаа сонгоно</h4><p>Анхан, дунд, ахисан шатнаас өөрийн түвшинд тохирохыг сонгоно.</p></li>
+        <li class="card"><h4>Бүртгүүлнэ</h4><p>Бүртгэлийн хуудсанд өөрийн мэдээллийг бөглөнө.</p></li>
+        <li class="card"><h4>Шилжүүлнэ</h4><p>Гүйлгээний утгад нэр, сарыг бичнэ.</p></li>
+        <li class="card"><h4>Баталгаажуулна</h4><p>Төлбөр баталгаажуулах маягтыг бөглөнө.</p></li>
+      </ol>
+
+      <h3>Түгээмэл асуулт</h3>
+      <details class="card"><summary>Төлбөрийг хэзээ төлөх вэ?</summary><p>Сар бүрийн эхний 7 хоногт төлнө.</p></details>
+      <details class="card"><summary>Хуваарь өөрчлөгдөж болох уу?</summary><p>Болно. Өөрчлөлтийг урьдчилан мэдэгдэнэ.</p></details>
+      <details class="card"><summary>Багцаа сольж болох уу?</summary><p>Дараа сарын эхнээс сольж болно.</p></details>
+    </section>
+
+    <section class="panel" id="hungulult" aria-labelledby="h-hungulult">
+      <h2 id="h-hungulult">Хөнгөлөлт, нөхцөл</h2>
+      <p class="lead">Гэр бүл болон урьдчилж төлсөн суралцагчид хөнгөлөлт үзүүлнэ.</p>
+
+      <div class="split">
+        <div class="split-main">
+          <h3>Хөнгөлөлт</h3>
+          <dl>
+            <dt>Хоёр дахь хүүхэд</dt><dd>Нэг гэр бүлээс хоёр дахь хүүхдэд сарын төлбөрөөс 10% хөнгөлнө.</dd>
+            <dt>Урьдчилж төлөх</dt><dd>3 сарын төлбөрийг нэг дор төлвөл 5% хөнгөлнө.</dd>
+          </dl>
+          <h3>Нөхцөл</h3>
+          <dl>
+            <dt>Төлөх хугацаа</dt><dd>Сар бүрийн эхний 7 хоногт.</dd>
+            <dt>Бүртгэл</dt><dd>Бүртгэлийг урьдчилан баталгаажуулна.</dd>
+          </dl>
+        </div>
+        <aside class="card split-side">
+          <h3>Анхаарах</h3>
+          <ul>
+            <li>Хөнгөлөлтүүдийг нэгтгэхгүй</li>
+            <li>Хуваарьт өөрчлөлт орж болно</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel" id="batalgaajuulah" aria-labelledby="h-batalgaajuulah">
+      <h2 id="h-batalgaajuulah">Төлбөр баталгаажуулах</h2>
+      <p class="lead">Төлбөр шилжүүлсний дараа энэ маягтыг бөглөнө үү.</p>
+
+      <form class="form card" action="#batalgaajuulah" method="get">
+        <div class="field"><label for="parent">Эцэг эхийн нэр</label><input id="parent" name="parent" type="text" required></div>
+        <div class="field"><label for="phone">Утасны дугаар</label><input id="phone" name="phone" type="tel" pattern="[0-9]{8}" title="8 оронтой тоо" required></div>
+        <div class="field"><label for="child">Хүүхдийн нэр</label><input id="child" name="child" type="text" required></div>
+        <div class="field">
+          <label for="plan">Багц</label>
+          <select id="plan" name="plan" required>
+            <option value="">Сонгоно уу</option>
+            <option value="anhan" data-price="150000">Анхан шат – 150,000₮</option>
+            <option value="dund" data-price="180000">Дунд шат – 180,000₮</option>
+            <option value="ahisan" data-price="220000">Ахисан шат – 220,000₮</option>
+          </select>
+        </div>
+        <div class="field"><label for="month">Төлсөн сар</label><input id="month" name="month" type="month" required></div>
+        <div class="field"><label for="amount">Шилжүүлсэн дүн (₮)</label><input id="amount" name="amount" type="number" min="1000" step="1000" required></div>
+        <fieldset>
+          <legend>Төлбөрийн хэлбэр</legend>
+          <label><input type="radio" name="method" value="bank" checked> Банкны шилжүүлэг</label>
+          <label><input type="radio" name="method" value="cash"> Бэлнээр</label>
+        </fieldset>
+        <label><input type="checkbox" name="agree" required> Оруулсан мэдээлэл үнэн болохыг баталж байна</label>
+        <button class="btn" type="submit">Баталгаажуулах</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../assets/js/layout.js" data-base="../"></script>
+  <script src="../assets/js/form-helper.js"></script>
+  <script src="Nandia.js"></script>
+</body>
+</html>

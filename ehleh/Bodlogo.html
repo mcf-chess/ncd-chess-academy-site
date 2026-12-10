@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Нэг нүүдлээр мат тавих шатрын бодлогууд. Өдөр бүр шинэ бодлого гарна.">
+    <title>Шатрын бодлого | NCD Chess Academy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Ganaa.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="nuur inner">
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">NCD Chess Academy</p>
+                <h1>Өдрийн шатрын бодлого</h1>
+                <p>Цагаан нэг нүүдлээр мат тавина. Эхлээд хөлөө дараад, дараа нь очих нүдээ дарна.</p>
+            </div>
+        </section>
+        <nav class="sub-nav" aria-label="Нүүр хэсгийн хуудсууд"><div class="wrap">
+            <a href="Ganaa.html">Нүүр</a>
+            <a href="Zorilgo.html">Бидний зорилго</a>
+            <a href="Gadaad.html">Гадаад чансаа</a>
+            <a href="Dotood.html">Дотоод чансаа</a>
+            <a href="Ahits.html">Ахицын тайлан</a>
+            <a href="Bodlogo.html" class="current" aria-current="page">Шатрын бодлого</a>
+            <a href="Tuvshin.html">Түвшин тодорхойлох</a>
+            <a href="Medee.html">Мэдээ</a>
+            <a href="Asuult.html">Асуулт</a>
+        </div></nav>
+
+        <section class="block">
+            <div class="wrap">
+                <div id="puzzle-state"></div>
+                <div id="puzzle-area" hidden>
+                    <div class="puzzle">
+                        <div class="puzzle-board" id="puzzle-board" role="group" aria-label="Шатрын самбар"></div>
+                        <div class="puzzle-side">
+                            <p class="puzzle-theme" id="puzzle-theme"></p>
+                            <p class="puzzle-title" id="puzzle-title"></p>
+                            <p class="puzzle-status" id="puzzle-status" role="status" aria-live="polite"></p>
+                            <p class="puzzle-score" id="puzzle-score"></p>
+                            <div class="buttons">
+                                <button class="btn" type="button" id="puzzle-hint">Санамж</button>
+                                <button class="btn btn-plain" type="button" id="puzzle-answer">Хариу харах</button>
+                                <button class="btn btn-plain" type="button" id="puzzle-next">Дараагийн бодлого</button>
+                            </div>
+                            <div class="puzzle-pick">
+                                <p class="note">Бодлого сонгох</p>
+                                <div class="pick-row" id="puzzle-list"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="note foot-note">Бодсон бодлогын тоо зөвхөн таны хөтөч дээр хадгалагдана. Бусад төхөөрөмж дээр харагдахгүй.</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="Ganaa-data.js"></script>
+    <script src="Bodlogo.js"></script>
+</body>
+</html>

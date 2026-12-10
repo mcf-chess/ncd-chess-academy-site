@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бүртгэл | NCD Chess Academy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d4a937'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='central' font-size='42' fill='%231f3328'%3E%E2%99%9E%EF%B8%8E%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/sumiya.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="reg-page">
+
+        <header class="reg-hero">
+            <span class="reg-piece p1" aria-hidden="true">&#9820;&#xFE0E;</span>
+            <span class="reg-piece p2" aria-hidden="true">&#9819;&#xFE0E;</span>
+            <span class="reg-piece p3" aria-hidden="true">&#9821;&#xFE0E;</span>
+            <span class="reg-piece p4" aria-hidden="true">&#9823;&#xFE0E;</span>
+
+            <div class="reg-brand">
+                <span class="reg-brand-mark" aria-hidden="true">&#9822;&#xFE0E;</span>
+                <span class="reg-brand-name">NCD <b>Chess</b> Academy</span>
+            </div>
+
+            <h1>Шатрын хичээлд бүртгүүлэх</h1>
+            <p>Маягтыг бөглөөд илгээхэд бид тантай удахгүй холбогдоно.</p>
+
+            <nav class="reg-tabs" aria-label="Бүртгэлийн хэсэг">
+                <a href="../burtgel-zaavar/index.html">Заавар</a>
+                <a href="../turvshin/index.html">Түвшин</a>
+                <a href="../burtgel/index.html" class="active" aria-current="page">Бүртгэл</a>
+                <a href="../tugeemel-asuult/index.html">Асуулт</a>
+            </nav>
+        </header>
+
+        <section class="reg-card">
+            <!-- AJAX GET: бүртгэлийн нөхцөл (data/nuhtsul.html) -->
+            <div id="html-box" class="reg-note"></div>
+
+            <form id="reg-form" class="reg-form" action="register.php" method="POST">
+
+                <h2 class="reg-group"><span>1</span> Сурагчийн мэдээлэл</h2>
+                <div class="reg-row">
+                    <div class="reg-field">
+                        <label for="child-name">Сурагчийн нэр *</label>
+                        <input type="text" id="child-name" name="child_name" placeholder="Жишээ: Бат" required>
+                    </div>
+                    <div class="reg-field">
+                        <label for="age">Нас *</label>
+                        <input type="number" id="age" name="age" min="4" max="99" placeholder="Жишээ: 10" required>
+                    </div>
+                </div>
+
+                <h2 class="reg-group"><span>2</span> Холбоо барих</h2>
+                <div class="reg-row">
+                    <div class="reg-field">
+                        <label for="parent-name">Эцэг/эхийн нэр</label>
+                        <input type="text" id="parent-name" name="parent_name" placeholder="Жишээ: Болд">
+                    </div>
+                    <div class="reg-field">
+                        <label for="phone">Утасны дугаар *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="99112233"
+                               pattern="[0-9]{8}" maxlength="8" inputmode="numeric"
+                               title="8 оронтой тоо оруулна уу" required>
+                    </div>
+                </div>
+                <div class="reg-field">
+                    <label for="email">Имэйл</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com">
+                </div>
+
+                <h2 class="reg-group"><span>3</span> Хичээлийн сонголт</h2>
+                <div class="reg-row">
+                    <div class="reg-field">
+                        <label for="level">Шатрын түвшин * <a href="../turvshin/index.html" class="reg-hint">тайлбар</a></label>
+                        <select id="level" name="level" required>
+                            <option value="">Сонгоно уу</option>
+                            <option value="beginner">Анхан шат</option>
+                            <option value="intermediate">Дунд шат</option>
+                            <option value="advanced">Ахисан шат</option>
+                        </select>
+                    </div>
+                    <div class="reg-field">
+                        <label for="schedule">Хичээлийн цаг *</label>
+                        <select id="schedule" name="schedule" required>
+                            <option value="">Сонгоно уу</option>
+                            <option value="weekday-morning">Ажлын өдөр, өглөө</option>
+                            <option value="weekday-evening">Ажлын өдөр, орой</option>
+                            <option value="weekend">Бямба, Ням</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="reg-field">
+                    <label for="note">Нэмэлт тайлбар</label>
+                    <textarea id="note" name="note" rows="4" placeholder="Асуулт, хүсэлтээ бичнэ үү"></textarea>
+                </div>
+
+                <label class="reg-check">
+                    <input type="checkbox" name="agree" required>
+                    <span>Миний оруулсан мэдээлэл үнэн болохыг баталгаажуулж байна.</span>
+                </label>
+
+                <button type="submit" class="reg-btn">Бүртгүүлэх →</button>
+                <div id="reg-msg" class="reg-msg" role="status" aria-live="polite" hidden></div>
+            </form>
+        </section>
+
+        <!-- AJAX GET: удахгүй эхлэх хичээлүүд (data/hicheel.json) -->
+        <section class="reg-card wide reveal">
+            <h2 class="reg-title">Удахгүй эхлэх хичээлүүд</h2>
+            <p class="reg-lead">Сул байртай хичээлээ сонгоод бүртгүүлээрэй.</p>
+            <div id="json-box"></div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../../assets/js/layout.js" data-base="../../"></script>
+    <script src="../assets/sumiya.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 101,
+    "ner": "Шатрын үндэс",
+    "turvshin": "Анхан шат",
+    "level": "beginner",
+    "une": 120000,
+    "ehlehOgnoo": "2027-01-06",
+    "bairtai": true
+  },
+  {
+    "id": 102,
+    "ner": "Тактикийн дасгал",
+    "turvshin": "Дунд шат",
+    "level": "intermediate",
+    "une": 150000,
+    "ehlehOgnoo": "2027-01-13",
+    "bairtai": false
+  },
+  {
+    "id": 103,
+    "ner": "Тэмцээний бэлтгэл",
+    "turvshin": "Ахисан шат",
+    "level": "advanced",
+    "une": 200000,
+    "ehlehOgnoo": "2027-01-20",
+    "bairtai": true
+  },
+  {
+    "id": 104,
+    "ner": "Хүүхдийн шатар",
+    "turvshin": "Анхан шат",
+    "level": "beginner",
+    "une": 90000,
+    "ehlehOgnoo": "2027-02-03",
+    "bairtai": true
+  }
+]

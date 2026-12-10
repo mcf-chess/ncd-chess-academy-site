@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Академийн зорилго: дотоод болон гадаад чансаа, цол, зэргийг шавь бүрт хүртээх.">
+    <title>Бидний зорилго | NCD Chess Academy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Ganaa.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="nuur inner">
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">NCD Chess Academy</p>
+                <h1>Бидний зорилго</h1>
+                <p>Чансаагаа ахиулж, цол, зэргээ авцгаая.</p>
+            </div>
+        </section>
+        <nav class="sub-nav" aria-label="Нүүр хэсгийн хуудсууд"><div class="wrap">
+            <a href="Ganaa.html">Нүүр</a>
+            <a href="Zorilgo.html" class="current" aria-current="page">Бидний зорилго</a>
+            <a href="Gadaad.html">Гадаад чансаа</a>
+            <a href="Dotood.html">Дотоод чансаа</a>
+            <a href="Ahits.html">Ахицын тайлан</a>
+            <a href="Bodlogo.html">Шатрын бодлого</a>
+            <a href="Tuvshin.html">Түвшин тодорхойлох</a>
+            <a href="Medee.html">Мэдээ</a>
+            <a href="Asuult.html">Асуулт</a>
+        </div></nav>
+
+        <section class="block">
+            <div class="wrap">
+                <h2>Хоёр чиглэлээр өснө</h2>
+                <p class="note">Шавь бүр дотоодын чансаагаар эхэлж, чадвар нь өсөхөд олон улсын рейтингтэй болно.</p>
+                <div id="chansaa-state"></div>
+                <div class="row goal-row" id="goal-area" hidden>
+                    <article class="box goal-card goal-dotood enter" style="--i:0">
+                        <span class="icon" aria-hidden="true">&#9817;&#xFE0E;</span>
+                        <h3>Дотоодын чансаа</h3>
+                        <p class="goal-range" id="range-dotood"></p>
+                        <p>Монголын шатрын холбооны рейтингээр V зэргээс Спортын мастер хүртэл.</p>
+                        <a class="btn" href="Dotood.html">Дотоод чансааг үзэх</a>
+                    </article>
+                    <article class="box goal-card goal-gadaad enter" style="--i:1">
+                        <span class="icon" aria-hidden="true">&#9812;&#xFE0E;</span>
+                        <h3>Гадаад чансаа</h3>
+                        <p class="goal-range" id="range-gadaad"></p>
+                        <p>Олон улсын рейтингээр Спортын дэд мастераас Олон улсын хэмжээний мастер хүртэл.</p>
+                        <a class="btn" href="Gadaad.html">Гадаад чансааг үзэх</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="block grey">
+            <div class="wrap">
+                <h2>Цол, зэрэгт хүрэх 3 алхам</h2>
+                <ol class="route">
+                    <li class="box enter" style="--i:0"><b>1</b><h3>Рейтинг цуглуулна</h3><p>Тэмцээнд тогтмол оролцож, рейтингээ нэмнэ.</p></li>
+                    <li class="box enter" style="--i:1"><b>2</b><h3>Норм биелүүлнэ</h3><p id="norm-text">Цол авахад тооцох тэмцээн стандарт цагтай байна.</p></li>
+                    <li class="box enter" style="--i:2"><b>3</b><h3>Хүсэлт гаргана</h3><p>Академи материалыг бүрдүүлж, Монголын шатрын холбооны Мэргэшлийн хороонд ирүүлнэ.</p></li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="Ganaa-data.js"></script>
+    <script src="Chansaa.js"></script>
+</body>
+</html>

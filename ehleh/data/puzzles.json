@@ -1,0 +1,9 @@
+[
+  { "id": "back-rank", "title": "Арын эгнээний мат", "theme": "Арын эгнээ", "fen": "6k1/5ppp/8/8/8/8/5PPP/R5K1", "mates": ["a1a8"] },
+  { "id": "scholar", "title": "Сул цэрэг f7", "theme": "Эхлэлтийн урхи", "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR", "mates": ["h5f7"] },
+  { "id": "smothered", "title": "Моринд дарагдсан мат", "theme": "Морины мат", "fen": "6rk/6pp/8/6N1/8/8/8/6K1", "mates": ["g5f7"] },
+  { "id": "queen-king", "title": "Бэрс, хаан хамтдаа", "theme": "Төгсгөл", "fen": "7k/5Q2/6K1/8/8/8/8/8", "mates": ["f7g7", "f7h7", "f7f8", "f7e8"] },
+  { "id": "rook-corner", "title": "Тэрэг буланд", "theme": "Төгсгөл", "fen": "k7/8/1K6/8/8/8/8/7R", "mates": ["h1h8"] },
+  { "id": "rook-file", "title": "Тэрэг d-эгнээгээр", "theme": "Арын эгнээ", "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1", "mates": ["d1d8"] },
+  { "id": "queen-back", "title": "Бэрс тавцангийн ирмэгт", "theme": "Төгсгөл", "fen": "7k/6pp/8/8/8/8/1Q6/K7", "mates": ["b2b8"] }
+]

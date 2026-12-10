@@ -1,0 +1,140 @@
+
+.ok-card, .none-card {
+  text-align: center;
+  overflow: hidden;
+}
+
+/* ---------- Зурагдаж гарах ✓ тэмдэг ---------- */
+.check {
+  width: 110px;
+  height: 110px;
+  margin: 4px auto 16px;
+  display: block;
+  animation: popIn 0.6s 0.7s cubic-bezier(.3,1.4,.5,1) both;
+}
+.check-circle {
+  fill: #e3f1e7;
+  stroke: var(--color-primary, #2f4a3a);
+  stroke-width: 5;
+  stroke-dasharray: 280;
+  stroke-dashoffset: 280;
+  animation: draw 0.8s 0.9s ease-out forwards;
+}
+.check-mark {
+  fill: none;
+  stroke: var(--color-accent, #d4a937);
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 70;
+  stroke-dashoffset: 70;
+  animation: draw 0.45s 1.5s ease-out forwards;
+}
+
+.ok-title {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-primary, #2f4a3a);
+  animation: riseIn 0.6s 1.2s both;
+}
+.ok-lead { margin: 0 0 24px; animation: riseIn 0.6s 1.35s both; }
+.ok-lead b { color: var(--color-accent-dark, #a8821c); }
+
+/* ---------- Дараагийн алхмууд ---------- */
+.ok-next {
+  list-style: none;
+  margin: 0 auto 26px;
+  padding: 0;
+  max-width: 420px;
+  text-align: left;
+}
+.ok-next li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: var(--color-bg, #f5f3ee);
+  animation: slideIn 0.5s cubic-bezier(.2,.8,.2,1) both;
+}
+.ok-next li:nth-child(1) { animation-delay: 1.6s; }
+.ok-next li:nth-child(2) { animation-delay: 1.75s; }
+.ok-next li:nth-child(3) { animation-delay: 1.9s; }
+.ok-next span {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-primary, #2f4a3a);
+  color: var(--color-accent, #d4a937);
+  font-size: 17px;
+}
+
+.ok-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  animation: riseIn 0.6s 2.05s both;
+}
+.ok-actions .reg-btn { margin: 0; }
+
+/* ---------- Шатрын дүрсүүд бороо шиг унана ---------- */
+.confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.confetti span {
+  position: absolute;
+  top: -40px;
+  left: var(--x);
+  font-size: 26px;
+  color: var(--color-accent, #d4a937);
+  opacity: 0;
+  animation: fall 2.6s calc(1.4s + var(--d)) cubic-bezier(.3,.6,.6,1) forwards;
+}
+.confetti span:nth-child(even) { color: var(--color-primary, #2f4a3a); font-size: 22px; }
+
+/* ---------- Олдсонгүй төлөв ---------- */
+.none-icon {
+  font-size: 64px;
+  line-height: 1;
+  color: var(--color-primary, #2f4a3a);
+  opacity: 0.5;
+  margin-bottom: 10px;
+  animation: tipOver 1.4s 0.8s ease-in-out both;
+}
+.none-card .ok-title, .none-card .ok-lead, .none-card .ok-actions { animation-delay: 0.9s; }
+
+@keyframes draw    { to { stroke-dashoffset: 0; } }
+@keyframes slideIn { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
+@keyframes fall {
+  0%   { opacity: 0; transform: translateY(0) rotate(0); }
+  10%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translateY(520px) rotate(var(--r)); }
+}
+@keyframes tipOver {
+  0%   { transform: rotate(0); }
+  40%  { transform: rotate(-18deg); }
+  70%  { transform: rotate(8deg); }
+  100% { transform: rotate(0); }
+}
+
+/* Хөдөлгөөн багасгах үед зураас шууд харагдана */
+@media (prefers-reduced-motion: reduce) {
+  .check-circle, .check-mark { stroke-dashoffset: 0; }
+  .confetti { display: none; }
+}
+
+@media (max-width: 640px) {
+  .ok-title { font-size: 23px; }
+  .ok-actions .reg-btn { flex: 1 1 100%; }
+}

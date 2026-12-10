@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бүртгэл | NCD Chess Academy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Sumiya.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>Шатрын хичээлд бүртгүүлэх</h1>
+            <p>Маягтыг бөглөөд илгээхэд бид тантай удахгүй холбогдоно.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="card reg-card">
+            <form class="reg-form" action="#" method="get">
+
+                <h2 class="reg-group"><span>1</span> Сурагчийн мэдээлэл</h2>
+                <div class="reg-row">
+                    <div class="reg-field">
+                        <label for="child-name">Сурагчийн нэр *</label>
+                        <input type="text" id="child-name" name="child_name" placeholder="Жишээ: Бат" required>
+                    </div>
+                    <div class="reg-field">
+                        <label for="age">Нас *</label>
+                        <input type="number" id="age" name="age" min="4" max="99" placeholder="Жишээ: 10" required>
+                    </div>
+                </div>
+
+                <h2 class="reg-group"><span>2</span> Холбоо барих</h2>
+                <div class="reg-row">
+                    <div class="reg-field">
+                        <label for="parent-name">Эцэг/эхийн нэр</label>
+                        <input type="text" id="parent-name" name="parent_name" placeholder="Жишээ: Болд">
+                    </div>
+                    <div class="reg-field">
+                        <label for="phone">Утасны дугаар *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="99112233"
+                               pattern="[0-9]{8}" maxlength="8" inputmode="numeric"
+                               title="8 оронтой тоо оруулна уу" required>
+                    </div>
+                </div>
+                <div class="reg-field">
+                    <label for="email">Имэйл</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com">
+                </div>
+
+                <h2 class="reg-group"><span>3</span> Хичээлийн сонголт</h2>
+                <div class="reg-row">
+                    <div class="reg-field">
+                        <label for="level">Шатрын түвшин *</label>
+                        <select id="level" name="level" required>
+                            <option value="">Сонгоно уу</option>
+                            <option value="beginner">Анхан шат</option>
+                            <option value="intermediate">Дунд шат</option>
+                            <option value="advanced">Ахисан шат</option>
+                        </select>
+                    </div>
+                    <div class="reg-field">
+                        <label for="schedule">Хичээлийн цаг *</label>
+                        <select id="schedule" name="schedule" required>
+                            <option value="">Сонгоно уу</option>
+                            <option value="weekday-morning">Ажлын өдөр, өглөө</option>
+                            <option value="weekday-evening">Ажлын өдөр, орой</option>
+                            <option value="weekend">Бямба, Ням</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="reg-field">
+                    <label for="note">Нэмэлт тайлбар</label>
+                    <textarea id="note" name="note" rows="4" maxlength="300" placeholder="Асуулт, хүсэлтээ бичнэ үү"></textarea>
+                </div>
+
+                <label class="reg-check">
+                    <input type="checkbox" name="agree" required>
+                    <span>Миний оруулсан мэдээлэл үнэн болохыг баталгаажуулж байна.</span>
+                </label>
+
+                <button type="submit" class="btn">Бүртгүүлэх</button>
+            </form>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="../assets/js/form-helper.js"></script>
+    <script src="Sumiya.js"></script>
+</body>
+</html>

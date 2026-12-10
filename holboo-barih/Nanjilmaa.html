@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Холбоо барих | NCD Chess Academy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Nanjilmaa.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container contact-page">
+
+        <!--ҮНДСЭН ХОЛБОО БАРИХ ХУУДАС-->
+        <div id="main-contact-view">
+            
+            <section class="contact-hero">
+                <div class="contact-hero-text">
+                    <p class="contact-eyebrow">NCD CHESS ACADEMY</p>
+                    <h1 class="page-title">Холбоо барих</h1>
+                    <p class="contact-intro">
+                        Бүртгэл, хичээлийн хуваарь, дасгалжуулагчийн талаар асуух зүйл байвал
+                        бидэнтэй холбогдоорой. Доорх 5 салбараас сонгон дарж тухайн салбарын
+                        тусдаа хуудсыг нээнэ үү.
+                    </p>
+                </div>
+                <div class="contact-hero-board" aria-hidden="true">
+                    <span class="piece p1">♞</span>
+                    <span class="piece p2">♛</span>
+                    <span class="piece p3">♜</span>
+                </div>
+            </section>
+
+            <section class="contact-main">
+
+                <!-- Түргэн холбоо -->
+                <div class="contact-cards">
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">☎</span>
+                        <h3>Утас</h3>
+                        <p><a href="tel:+97677112233">7711 2233</a></p>
+                    </article>
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">✉</span>
+                        <h3>И-мэйл</h3>
+                        <p><a href="mailto:info@ncdchess.mn">info@ncdchess.mn</a></p>
+                    </article>
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">⌖</span>
+                        <h3>Салбарын тоо</h3>
+                        <p>Улаанбаатарт 5 салбар</p>
+                    </article>
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">◷</span>
+                        <h3>Ажлын цаг</h3>
+                        <p>Да – Ба: 09:00 – 20:00</p>
+                        <p>Бя – Ня: 10:00 – 18:00</p>
+                    </article>
+                </div>
+
+                <!-- 5 САЛБАРЫН ЖАГСААЛТ-->
+                <section class="branch-section" aria-label="5 салбар">
+                    <div class="contact-head">
+                        <h2>Манай 5 салбар (Сонгож дарна уу)</h2>
+                        <p>Салбар тус бүр дээр дарахад тухайн салбарын дэлгэрэнгүй хуудас нээгдэнэ.</p>
+                    </div>
+
+                    <!-- 5 салбарын nav товчнууд -->
+                    <div class="branch-nav" id="branch-nav"></div>
+
+                    <!-- 5 салбарын картууд -->
+                    <div class="branch-summary-grid" id="branch-summary-grid"></div>
+                </section>
+
+                <div class="contact-body">
+
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="contact-head">
+                            <h2>Зурвас илгээх</h2>
+                            <p>Доорх маягтыг бөглөнө үү.</p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="c-name">Нэр</label>
+                            <input type="text" id="c-name" name="name" autocomplete="name" required>
+                            <span class="form-error" id="err-name" role="alert"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="c-phone">Утасны дугаар</label>
+                                <input type="tel" id="c-phone" name="phone" inputmode="numeric"
+                                       autocomplete="tel" placeholder="99112233" required>
+                                <span class="form-error" id="err-phone" role="alert"></span>
+                            </div>
+                            <div class="form-field">
+                                <label for="c-email">И-мэйл</label>
+                                <input type="email" id="c-email" name="email" autocomplete="email"
+                                       placeholder="name@example.com">
+                                <span class="form-error" id="err-email" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="c-branch">Салбар</label>
+                                <select id="c-branch" name="branch">
+                                    <option value="1-р салбар: Төв (СБД)">1-р салбар: Төв (СБД)</option>
+                                    <option value="2-р салбар: Зайсан (ХУД)">2-р салбар: Зайсан (ХУД)</option>
+                                    <option value="3-р салбар: 13-р хороолол (БЗД)">3-р салбар: 13-р хороолол (БЗД)</option>
+                                    <option value="4-р салбар: Драгон (СХД)">4-р салбар: Драгон (СХД)</option>
+                                    <option value="5-р салбар: Тэнгис (ЧД)">5-р салбар: Тэнгис (ЧД)</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="c-subject">Сэдэв</label>
+                                <select id="c-subject" name="subject">
+                                    <option value="Бүртгэл">Бүртгэл</option>
+                                    <option value="Хичээлийн хуваарь">Хичээлийн хуваарь</option>
+                                    <option value="Дасгалжуулагч">Дасгалжуулагч</option>
+                                    <option value="Бусад">Бусад</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="c-message">Зурвас</label>
+                            <textarea id="c-message" name="message" rows="5" maxlength="1000" required></textarea>
+                            <span class="form-error" id="err-message" role="alert"></span>
+                        </div>
+
+                        <button type="submit" class="form-submit">Илгээх</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <!-- Зураг + газрын зураг -->
+                    <aside class="contact-side">
+                        <div class="contact-photo">
+                            <img src="../assets/images/contact.jpg" alt="NCD Chess Academy" onerror="this.remove()">
+                            <div class="contact-photo-text">
+                                <span class="contact-badge">NCD CHESS</span>
+                                <p>Шатрын ур чадвараа хамтдаа хөгжүүлье.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-map">
+                            <iframe
+                                title="Улаанбаатар салбарууд"
+                                src="https://www.google.com/maps?q=Ulaanbaatar&output=embed"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </aside>
+
+                </div>
+            </section>
+        </div>
+
+       
+        
+        <div id="single-branch-view" class="single-branch-view" hidden></div>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="Nanjilmaa.js"></script>
+
+</body>
+</html>

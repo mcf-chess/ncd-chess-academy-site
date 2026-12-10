@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Монголын дотоод рейтингээр V зэргээс Спортын мастер хүртэл авах зам. Өөрийн рейтингээ оруулж шалгана уу.">
+    <title>Дотоод чансаа | NCD Chess Academy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Ganaa.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="nuur inner">
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">NCD Chess Academy</p>
+                <h1>Дотоод чансаа</h1>
+                <p>Дотоод рейтингээр зэрэг, цол авах шат.</p>
+            </div>
+        </section>
+        <nav class="sub-nav" aria-label="Нүүр хэсгийн хуудсууд"><div class="wrap">
+            <a href="Ganaa.html">Нүүр</a>
+            <a href="Zorilgo.html">Бидний зорилго</a>
+            <a href="Gadaad.html">Гадаад чансаа</a>
+            <a href="Dotood.html" class="current" aria-current="page">Дотоод чансаа</a>
+            <a href="Ahits.html">Ахицын тайлан</a>
+            <a href="Bodlogo.html">Шатрын бодлого</a>
+            <a href="Tuvshin.html">Түвшин тодорхойлох</a>
+            <a href="Medee.html">Мэдээ</a>
+            <a href="Asuult.html">Асуулт</a>
+        </div></nav>
+
+        <section class="block">
+            <div class="wrap">
+                <div class="toolbar">
+                    <div class="filters" id="gender" role="group" aria-label="Хүйс">
+                        <button type="button" class="filter active" data-gender="men" aria-pressed="true">Эрэгтэй</button>
+                        <button type="button" class="filter" data-gender="women" aria-pressed="false">Эмэгтэй</button>
+                    </div>
+                    <div class="rating-input">
+                        <label for="my-rating">Миний рейтинг</label>
+                        <input type="number" id="my-rating" min="0" max="3000" step="1" inputmode="numeric" placeholder="1450">
+                    </div>
+                </div>
+                <p class="result-count" id="rating-result" role="status" aria-live="polite">Рейтингээ оруулбал таны зэрэг, дараагийн зорилго гарна.</p>
+                <div id="chansaa-state"></div>
+                <div id="dotood-area" hidden>
+                    <ol class="ladder" id="ladder" aria-label="Дотоод зэрэг, цол"></ol>
+                    <div class="box medal-box enter">
+                        <span class="icon" aria-hidden="true">&#9818;&#xFE0E;</span>
+                        <div>
+                            <h3>Зэргийн тэмцээнээр</h3>
+                            <p id="tour-text"></p>
+                        </div>
+                    </div>
+                    <p class="note" id="norm-text"></p>
+                    <p class="more"><a href="Gadaad.html">Гадаад чансааг үзэх →</a></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="Ganaa-data.js"></script>
+    <script src="Chansaa.js"></script>
+</body>
+</html>

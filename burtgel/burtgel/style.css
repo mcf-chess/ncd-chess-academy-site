@@ -1,0 +1,261 @@
+
+.reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ---------- Бүлгийн гарчиг ---------- */
+.reg-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--color-bg, #f5f3ee);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary, #2f4a3a);
+}
+.reg-group:first-child { margin-top: 0; }
+
+.reg-group span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-primary, #2f4a3a);
+  color: var(--color-surface, #fff);
+  font-size: 14px;
+  transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+/* Тухайн бүлгийн талбарыг бөглөж байх үед дугаар нь алтлаг болно */
+.reg-group.is-active span {
+  background: var(--color-accent, #d4a937);
+  color: var(--color-primary-dark, #1f3328);
+  transform: scale(1.15);
+}
+
+/* ---------- Талбарууд ---------- */
+.reg-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.reg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reg-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary, #3b4a41);
+  transition: color 0.2s;
+}
+.reg-field:focus-within label { color: var(--color-accent-dark, #a8821c); }
+
+.reg-hint {
+  margin-left: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--color-accent-dark, #a8821c);
+}
+
+.reg-field input,
+.reg-field select,
+.reg-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid color-mix(in srgb, var(--color-primary, #2f4a3a) 15%, var(--color-bg, #f5f3ee));
+  border-radius: var(--radius, 10px);
+  background: var(--color-bg, #fbfaf7);
+  font-size: 15px;
+  color: var(--color-text, #1f2a23);
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s, transform 0.2s;
+}
+
+.reg-field input::placeholder,
+.reg-field textarea::placeholder {
+  color: color-mix(in srgb, var(--color-text, #26332b) 45%, transparent);
+}
+
+.reg-field textarea { min-height: 100px; resize: vertical; }
+
+.reg-field input:hover,
+.reg-field select:hover,
+.reg-field textarea:hover {
+  border-color: color-mix(in srgb, var(--color-primary, #2f4a3a) 35%, var(--color-bg, #f5f3ee));
+}
+
+.reg-field input:focus,
+.reg-field select:focus,
+.reg-field textarea:focus {
+  outline: none;
+  background: var(--color-surface, #fff);
+  border-color: var(--color-primary, #2f4a3a);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary, #2f4a3a) 14%, transparent);
+  transform: translateY(-1px);
+}
+
+/* Бөглөсний дараах төлөв */
+.reg-field input:not(:placeholder-shown):valid {
+  border-color: #6f8a79;
+  border-color: color-mix(in srgb, var(--color-primary, #2f4a3a) 55%, white);
+}
+
+@supports selector(:has(*)) {
+  .reg-field select:valid:not(:has(option[value=""]:checked)) {
+    border-color: #6f8a79;
+    border-color: color-mix(in srgb, var(--color-primary, #2f4a3a) 55%, white);
+  }
+}
+
+.reg-field input:not(:placeholder-shown):invalid:not(:focus) {
+  border-color: #c0443a;
+  animation: shake 0.35s;
+}
+
+/* Хүснэгтээс сонгоход тодруулна */
+.reg-field select.flash { animation: flash 1.2s ease; }
+
+/* ---------- Checkbox ---------- */
+.reg-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 14px 16px;
+  border-radius: var(--radius, 10px);
+  background: var(--color-bg, #f5f3ee);
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.reg-check:hover {
+  background: color-mix(in srgb, var(--color-primary, #2f4a3a) 8%, var(--color-bg, #f5f3ee));
+}
+.reg-check input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--color-primary, #2f4a3a);
+  cursor: pointer;
+}
+.reg-check:focus-within {
+  outline: 3px solid color-mix(in srgb, var(--color-accent, #d4a937) 60%, transparent);
+  outline-offset: 2px;
+}
+
+/* ---------- Бүртгэлийн нөхцөл (AJAX-аар ачаалагдана) ---------- */
+.reg-note {
+  margin-bottom: 26px;
+}
+.reg-note:has(h3) {
+  display: flex;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius, 12px);
+  background: color-mix(in srgb, var(--color-accent, #d4a937) 12%, var(--color-surface, #fff));
+  border-left: 4px solid var(--color-accent, #d4a937);
+  animation: riseIn 0.5s both;
+}
+.reg-note-icon {
+  font-size: 30px;
+  line-height: 1;
+  color: var(--color-accent-dark, #a8821c);
+}
+.reg-note h3 { margin: 0 0 6px; font-size: 16px; color: var(--color-primary, #2f4a3a); }
+.reg-note ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; }
+.reg-note .reg-state { padding: 12px; }
+
+/* ---------- Хичээлийн хүснэгт (JSON) ---------- */
+.reg-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.reg-table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--color-surface, #fff);
+  background: var(--color-primary, #2f4a3a);
+}
+.reg-table th:first-child { border-radius: 10px 0 0 10px; }
+.reg-table th:last-child  { border-radius: 0 10px 10px 0; }
+.reg-table td {
+  padding: 14px;
+  border-bottom: 1px solid var(--color-bg, #f5f3ee);
+}
+.reg-table tbody tr {
+  animation: rowIn 0.5s cubic-bezier(.2,.8,.2,1) both;
+  transition: background 0.2s;
+}
+.reg-table tbody tr:hover { background: color-mix(in srgb, var(--color-primary, #2f4a3a) 5%, transparent); }
+
+.reg-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.reg-badge.yes { background: #e3f1e7; color: #24613a; }
+.reg-badge.no  { background: #fbe9e7; color: #a3352c; }
+
+.reg-pick {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: var(--color-primary, #2f4a3a);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+.reg-pick:hover { background: var(--color-accent, #d4a937); color: var(--color-primary-dark, #1f3328); transform: translateY(-1px); }
+.reg-pick:focus-visible { outline: 3px solid var(--color-accent, #d4a937); outline-offset: 2px; }
+.reg-pick:disabled { background: #ccc; color: #777; cursor: not-allowed; transform: none; }
+
+@keyframes rowIn { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
+@keyframes flash {
+  0%, 100% { box-shadow: 0 0 0 0 transparent; }
+  30%      { box-shadow: 0 0 0 6px color-mix(in srgb, var(--color-accent, #d4a937) 55%, transparent); }
+}
+
+/* ---------- Гар утас ---------- */
+@media (max-width: 640px) {
+  .reg-row { grid-template-columns: 1fr; }
+  .reg-btn { width: 100%; }
+
+  /* Хүснэгтийн мөр бүр карт болно */
+  .reg-table thead { display: none; }
+  .reg-table, .reg-table tbody, .reg-table tr, .reg-table td { display: block; }
+  .reg-table tr {
+    margin-bottom: 14px;
+    padding: 6px 0;
+    border-radius: 12px;
+    background: var(--color-bg, #f5f3ee);
+  }
+  .reg-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    border: none;
+  }
+  .reg-table td::before {
+    content: attr(data-label);
+    font-size: 13px;
+    color: color-mix(in srgb, var(--color-text, #26332b) 60%, transparent);
+  }
+  .reg-table td:last-child::before { content: none; }
+  .reg-pick { width: 100%; padding: 10px; }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Багшаас асуух | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Amaraa.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container coach-page">
+
+        <nav class="journey" aria-label="Багш сонгох алхмууд">
+            <ol>
+                <li><a href="Amaraa.html"><span class="j-num">1</span><span class="j-text"><b>Багш нар</b><small>Түвшнээрээ шүүх</small></span></a></li>
+                <li><a href="coach.html" data-keep="coach"><span class="j-num">2</span><span class="j-text"><b>Танилцах</b><small>Туршлагыг нь харах</small></span></a></li>
+                <li><a href="lesson-format.html" data-keep="coach"><span class="j-num">3</span><span class="j-text"><b>Хэлбэр</b><small>Хувийн эсвэл бүлэг</small></span></a></li>
+                <li><a href="ask-coach.html" data-keep="coach,format" aria-current="step"><span class="j-num">4</span><span class="j-text"><b>Асуух</b><small>Багшаас асуух</small></span></a></li>
+                <li><a href="faq.html"><span class="j-num">5</span><span class="j-text"><b>Тусламж</b><small>Түгээмэл асуулт</small></span></a></li>
+            </ol>
+        </nav>
+
+        <header class="page-head">
+            <p class="coach-eyebrow">БАГШ, COACH</p>
+            <h1 class="page-title">Багшаас асуух</h1>
+            <p class="coach-intro">Сонгосон багшдаа асуултаа илгээгээрэй. Өмнөх алхмуудад сонгосон багш, хичээлийн хэлбэр автоматаар бөглөгдөнө.</p>
+        </header>
+
+        <section class="card">
+            <p id="guide-status" class="status" role="status"></p>
+            <div id="guide-container" class="guide"></div>
+        </section>
+
+        <section class="card">
+            <h2>Багш нарын мэдээлэл</h2>
+            <p id="table-status" class="status" role="status"></p>
+            <div class="table-wrap">
+                <table id="coach-table" class="data-table" hidden>
+                    <thead>
+                        <tr>
+                            <th scope="col">Багш</th>
+                            <th scope="col">Цол</th>
+                            <th scope="col">Заах түвшин</th>
+                            <th scope="col" class="num">Ажилласан газар</th>
+                            <th scope="col">Онлайн хичээл</th>
+                            <th scope="col">Профайл шинэчилсэн</th>
+                        </tr>
+                    </thead>
+                    <tbody id="coach-rows"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Асуулт илгээх</h2>
+            <p class="muted">Багшийн арга барил, түвшин тодорхойлох талаар асуух зүйлээ илгээгээрэй.</p>
+
+            <form id="question-form" class="form-grid">
+                <div class="field">
+                    <label for="name">Таны нэр</label>
+                    <input id="name" name="name" type="text" autocomplete="name" placeholder="Жишээ: Болд" required minlength="2">
+                </div>
+                <div class="field">
+                    <label for="email">И-мэйл</label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="bold@example.com" required>
+                </div>
+                <div class="field">
+                    <label for="coach">Багш</label>
+                    <select id="coach" name="coach" required>
+                        <option value="">Багш ачаалагдаагүй байна</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="topic">Асуултын сэдэв</label>
+                    <select id="topic" name="topic">
+                        <option value="Заах арга барил">Заах арга барил</option>
+                        <option value="Түвшин тодорхойлох">Түвшин тодорхойлох</option>
+                        <option value="Тэмцээний бэлтгэл">Тэмцээний бэлтгэл</option>
+                        <option value="Бусад">Бусад</option>
+                    </select>
+                </div>
+                <div class="field field-wide">
+                    <label for="format">Сонирхож буй хичээлийн хэлбэр</label>
+                    <select id="format" name="format">
+                        <option value="">Шийдээгүй</option>
+                        <option value="private">Хувийн хичээл</option>
+                        <option value="group">Бүлгийн хичээл</option>
+                    </select>
+                </div>
+                <div class="field field-wide">
+                    <label for="message">Асуулт</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Асуултаа бичнэ үү (10-аас доошгүй тэмдэгт)" required minlength="10"></textarea>
+                </div>
+                <label class="check field-wide">
+                    <input id="wantsReply" name="wantsReply" type="checkbox" checked>
+                    И-мэйлээр хариу авахыг хүсэж байна
+                </label>
+                <button id="submit-btn" class="btn btn-primary" type="submit">Асуулт илгээх</button>
+            </form>
+
+            <p id="post-status" class="status" role="status"></p>
+            <div id="post-result" class="post-result" hidden>
+                <div>
+                    <h3>Илгээсэн хүсэлт</h3>
+                    <pre id="post-request"></pre>
+                </div>
+                <div>
+                    <h3>Серверийн хариу</h3>
+                    <pre id="post-response"></pre>
+                </div>
+            </div>
+
+            <p class="muted">
+                Анхааруулга: энэ маягт туршилтын сервер рүү илгээгддэг. Сервер асуултыг шалгаад түр хариу
+                буцаадаг бөгөөд мэдээллийг <b>хадгалдаггүй</b>.
+            </p>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/journey.js"></script>
+    <script src="js/tools.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/ask-coach.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+
+
+.scene {
+  position: relative;
+  height: 250px;
+  margin-bottom: 32px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(#dfeadb, #f5ecd2); /* өдрийн тэнгэр */
+  box-shadow: inset 0 0 0 1px rgba(31,51,40,0.08);
+}
+
+/* Нар: өдөр харагдаж, шөнө алга болно */
+.sun {
+  position: absolute;
+  top: 26px;
+  right: 12%;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f3d77a, var(--color-accent, #d4a937));
+  box-shadow: 0 0 30px 10px rgba(212,169,55,0.35);
+  animation-name: sunCycle;
+  animation-duration: 16s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+/* Шөнө: opacity-г мөчлөгөөр өөрчилнө */
+.night {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--color-primary-dark, #1f3328), var(--color-primary, #2f4a3a));
+  opacity: 0;
+  animation-name: dayNight;
+  animation-duration: 16s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+.moon {
+  position: absolute;
+  top: 26px;
+  right: 12%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: -10px 6px 0 0 #f5ecd2; /* хавирган сар */
+  transform: rotate(-20deg);
+}
+
+.star {
+  position: absolute;
+  color: var(--color-accent, #d4a937);
+  font-size: 14px;
+  animation-name: twinkle;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+.star:nth-of-type(2) { animation-delay: 0.5s; }
+.star:nth-of-type(3) { animation-delay: 1s; }
+.star:nth-of-type(4) { animation-delay: 1.5s; }
+
+/* Холын давхарга: удаан */
+.far {
+  position: absolute;
+  bottom: 56px;
+  left: 0;
+  width: calc(100% + 360px);
+  white-space: nowrap;
+  font-size: 56px;
+  line-height: 1;
+  color: rgba(31, 51, 40, 0.22);
+  animation-name: scroll360;
+  animation-duration: 40s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+.far span { display: inline-block; width: 120px; text-align: center; }
+
+/* Ойрын давхарга: хурдан */
+.near {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: calc(100% + 560px);
+  height: 56px;
+  background:
+    repeating-conic-gradient(var(--color-primary, #2f4a3a) 0 25%, var(--color-accent, #d4a937) 0 50%) 0 0 / 56px 56px;
+  box-shadow: inset 0 6px 10px rgba(0,0,0,0.2);
+  animation-name: scroll560;
+  animation-duration: 6s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Гол объект: пешка алхана */
+.hero-pawn {
+  position: absolute;
+  bottom: 50px;
+  left: 18%;
+  font-size: 76px;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 2px var(--color-primary-dark, #1f3328), 0 0 2px var(--color-primary-dark, #1f3328), 0 6px 10px rgba(0,0,0,0.35);
+  transform-origin: 50% 100%;
+  animation-name: walk;
+  animation-duration: 0.8s;
+  animation-direction: alternate;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.scene-caption {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-primary, #2f4a3a);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.scene-caption b { color: var(--color-accent-dark, #a8821c); }
+
+@keyframes dayNight {
+  0%, 35%  { opacity: 0; }  /* өдөр */
+  50%, 85% { opacity: 1; }  /* шөнө */
+  100%     { opacity: 0; }
+}
+@keyframes sunCycle {
+  0%, 35%  { opacity: 1; transform: translateY(0); }
+  50%, 85% { opacity: 0; transform: translateY(40px); }
+  100%     { opacity: 1; transform: translateY(0); }
+}
+@keyframes twinkle   { 50% { opacity: 0.2; } }
+@keyframes scroll360 { to { transform: translateX(-360px); } } /* 3 дүрс × 120px */
+@keyframes scroll560 { to { transform: translateX(-560px); } } /* 10 нүд × 56px */
+@keyframes walk {
+  from { transform: translateY(0) rotate(-5deg); }
+  to   { transform: translateY(-12px) rotate(5deg); }
+}
+
+/* =========================================================
+   Түвшний картууд (JSON-оос ачаалагдана)
+   ========================================================= */
+.levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.levels .reg-state { grid-column: 1 / -1; }
+
+.level {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 20px 20px;
+  border-radius: 16px;
+  background: var(--color-bg, #f5f3ee);
+  border-top: 5px solid var(--lv, #2f4a3a);
+  overflow: hidden;
+  animation: levelIn 0.7s cubic-bezier(.3,1.3,.5,1) both;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.level:nth-child(1) { --lv: #6f8a79; }
+.level:nth-child(2) { --lv: var(--color-primary, #2f4a3a); }
+.level:nth-child(3) { --lv: var(--color-accent, #d4a937); }
+
+.level:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(31,51,40,0.15);
+}
+
+/* Том дүрс арын дэвсгэрт */
+.level::after {
+  content: attr(data-icon);
+  position: absolute;
+  right: -10px;
+  bottom: -24px;
+  font-size: 120px;
+  line-height: 1;
+  color: var(--lv, #2f4a3a);
+  opacity: 0.08;
+  transition: transform 0.5s, opacity 0.3s;
+  pointer-events: none;
+}
+.level:hover::after { transform: rotate(-12deg) scale(1.1); opacity: 0.14; }
+
+.level-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: var(--lv, #2f4a3a);
+  color: #fff;
+  font-size: 34px;
+  line-height: 1;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  transition: transform 0.4s cubic-bezier(.3,1.6,.5,1);
+}
+.level:hover .level-icon { transform: translateY(-4px) rotate(-10deg) scale(1.08); }
+
+.level h3 { margin: 0 0 4px; font-size: 20px; color: var(--color-primary, #2f4a3a); }
+.level .for { margin: 0 0 6px; font-size: 14px; color: color-mix(in srgb, var(--color-text, #26332b) 65%, transparent); }
+.level .time {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--color-surface, #fff);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-primary, #2f4a3a);
+}
+.level ul { flex: 1; margin: 0 0 16px; padding: 0; list-style: none; }
+.level li { position: relative; padding: 5px 0 5px 22px; font-size: 14px; }
+.level li::before {
+  content: "\265F\FE0E";
+  position: absolute;
+  left: 0;
+  color: var(--lv, #2f4a3a);
+}
+.level .reg-btn { position: relative; z-index: 1; margin: 0; padding: 12px; font-size: 15px; }
+
+@keyframes levelIn {
+  from { opacity: 0; transform: translateY(30px) rotateX(20deg); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- Хөдөлгөөн багасгах ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .scene *, .scene *::before { animation: none !important; }
+}
+
+/* ---------- Гар утас ---------- */
+@media (max-width: 640px) {
+  .scene { height: 200px; }
+  .far { font-size: 40px; bottom: 44px; }
+  .near { height: 44px; }
+  .hero-pawn { font-size: 56px; bottom: 40px; left: 12%; }
+  .sun { width: 40px; height: 40px; top: 60px; }
+  .moon { width: 34px; height: 34px; top: 60px; }
+  .scene-caption { right: 12px; font-size: 12px; border-radius: 12px; }
+}

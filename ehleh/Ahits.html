@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сурагчийн сар бүрийн ахицыг тоогоор харуулсан тайлан: тактикийн оновчтой байдал, алдааны төрөл, ирц.">
+    <title>Ахицын тайлан | NCD Chess Academy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Ganaa.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="nuur inner">
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">NCD Chess Academy</p>
+                <h1>Ахицын тайлан</h1>
+                <p>Ахицыг сэтгэгдлээр биш, тоогоор харна.</p>
+            </div>
+        </section>
+        <nav class="sub-nav" aria-label="Нүүр хэсгийн хуудсууд"><div class="wrap">
+            <a href="Ganaa.html">Нүүр</a>
+            <a href="Zorilgo.html">Бидний зорилго</a>
+            <a href="Gadaad.html">Гадаад чансаа</a>
+            <a href="Dotood.html">Дотоод чансаа</a>
+            <a href="Ahits.html" class="current" aria-current="page">Ахицын тайлан</a>
+            <a href="Bodlogo.html">Шатрын бодлого</a>
+            <a href="Tuvshin.html">Түвшин тодорхойлох</a>
+            <a href="Medee.html">Мэдээ</a>
+            <a href="Asuult.html">Асуулт</a>
+        </div></nav>
+        <section class="block">
+            <div class="wrap">
+                <form class="lookup" id="lookup" novalidate>
+                    <label for="code">Сурагчийн код</label>
+                    <div class="lookup-row">
+                        <input type="text" id="code" name="code" placeholder="A-001" autocomplete="off" maxlength="12">
+                        <button type="submit" class="btn">Тайлан харах</button>
+                    </div>
+                    <p class="note" id="lookup-help">Жишээ код: A-001 эсвэл B-002.</p>
+                </form>
+
+                <div id="report-state"></div>
+
+                <div id="report" hidden>
+                    <div class="report-head">
+                        <div>
+                            <h2 id="r-name"></h2>
+                            <p class="note" id="r-level"></p>
+                        </div>
+                        <div class="filters" id="r-months" role="group" aria-label="Сар"></div>
+                    </div>
+
+                    <div class="box chart-box">
+                        <div class="filters" id="r-metrics" role="group" aria-label="Үзүүлэлт"></div>
+                        <div class="chart-top">
+                            <p class="chart-value" id="r-big"></p>
+                            <p class="chart-delta" id="r-delta"></p>
+                        </div>
+                        <div id="r-chart" class="chart" role="img" aria-label="Гурван сарын өөрчлөлтийн график"></div>
+                    </div>
+
+                    <div class="tiles" id="r-tiles"></div>
+
+                    <div class="report-cols">
+                        <div class="box">
+                            <h3>Алдааны төрөл</h3>
+                            <p class="note" id="r-err-month"></p>
+                            <div id="r-errors"></div>
+                        </div>
+                        <div class="box">
+                            <h3>Бодох хугацаа</h3>
+                            <div id="r-think"></div>
+                        </div>
+                    </div>
+
+                    <div class="box goal-box">
+                        <h3>Багшийн зорилго</h3>
+                        <p id="r-goal"></p>
+                        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="r-goal-bar">
+                            <div class="bar-fill" id="r-goal-fill"></div>
+                        </div>
+                        <p class="note" id="r-goal-text"></p>
+                    </div>
+
+                    <p class="note disclaimer" id="r-note"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="Ganaa-data.js"></script>
+    <script src="Ahits.js"></script>
+</body>
+</html>

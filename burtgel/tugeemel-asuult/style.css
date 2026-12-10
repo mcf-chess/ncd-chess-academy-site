@@ -1,0 +1,106 @@
+
+.faq-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.faq-search span {
+  position: absolute;
+  left: 16px;
+  font-size: 20px;
+  color: var(--color-primary, #2f4a3a);
+  opacity: 0.6;
+  transition: transform 0.3s, opacity 0.3s;
+  pointer-events: none;
+}
+.faq-search:focus-within span { transform: rotate(-20deg) scale(1.15); opacity: 1; }
+
+#search {
+  width: 100%;
+  padding: 14px 16px 14px 48px;
+  border: 1.5px solid color-mix(in srgb, var(--color-primary, #2f4a3a) 15%, var(--color-bg, #f5f3ee));
+  border-radius: 999px;
+  background: var(--color-bg, #fbfaf7);
+  font-size: 15px;
+  color: var(--color-text, #1f2a23);
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+#search:focus {
+  outline: none;
+  background: var(--color-surface, #fff);
+  border-color: var(--color-primary, #2f4a3a);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary, #2f4a3a) 14%, transparent);
+}
+
+.faq-count {
+  margin: 12px 4px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--color-text, #26332b) 60%, transparent);
+}
+
+/* ---------- Асуулт, хариулт ---------- */
+.faq {
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: var(--color-bg, #f5f3ee);
+  border: 1.5px solid transparent;
+  overflow: hidden;
+  animation: riseIn 0.5s cubic-bezier(.2,.8,.2,1) both;
+  transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+}
+.faq:nth-child(1) { animation-delay: 0.9s; }
+.faq:nth-child(2) { animation-delay: 0.97s; }
+.faq:nth-child(3) { animation-delay: 1.04s; }
+.faq:nth-child(4) { animation-delay: 1.11s; }
+.faq:nth-child(5) { animation-delay: 1.18s; }
+.faq:nth-child(6) { animation-delay: 1.25s; }
+.faq:nth-child(7) { animation-delay: 1.32s; }
+
+.faq:hover { border-color: color-mix(in srgb, var(--color-primary, #2f4a3a) 25%, transparent); }
+.faq[open] {
+  background: var(--color-surface, #fff);
+  border-color: var(--color-primary, #2f4a3a);
+  box-shadow: 0 8px 22px rgba(31,51,40,0.1);
+}
+
+.faq summary {
+  position: relative;
+  padding: 16px 52px 16px 18px;
+  font-weight: 700;
+  color: var(--color-primary, #2f4a3a);
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary:focus-visible { outline: 3px solid var(--color-accent, #d4a937); outline-offset: -3px; border-radius: 14px; }
+
+/* Эргэдэг + тэмдэг */
+.faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  margin-top: -14px;
+  border-radius: 50%;
+  background: var(--color-primary, #2f4a3a);
+  color: #fff;
+  font-size: 20px;
+  line-height: 27px;
+  text-align: center;
+  transition: transform 0.35s cubic-bezier(.3,1.4,.5,1), background 0.25s, color 0.25s;
+}
+.faq[open] summary::after {
+  transform: rotate(135deg);
+  background: var(--color-accent, #d4a937);
+  color: var(--color-primary-dark, #1f3328);
+}
+
+.faq-body { padding: 0 18px 16px; }
+.faq-body p { margin: 0; line-height: 1.7; }
+.faq-body a { color: var(--color-accent-dark, #a8821c); font-weight: 600; }
+.faq[open] .faq-body { animation: openDown 0.35s cubic-bezier(.2,.8,.2,1); }
+
+@keyframes openDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хичээлийн хэлбэр | NCD Chess Academy</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="Amaraa.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container coach-page">
+        <nav class="journey" aria-label="Багш сонгох алхмууд">
+            <ol>
+                <li><a href="Amaraa.html"><span class="j-num">1</span><span class="j-text"><b>Багш нар</b><small>Түвшнээрээ шүүх</small></span></a></li>
+                <li><a href="coach.html" data-keep="coach"><span class="j-num">2</span><span class="j-text"><b>Танилцах</b><small>Туршлагыг нь харах</small></span></a></li>
+                <li><a href="lesson-format.html" data-keep="coach" aria-current="step"><span class="j-num">3</span><span class="j-text"><b>Хэлбэр</b><small>Хувийн эсвэл бүлэг</small></span></a></li>
+                <li><a href="ask-coach.html" data-keep="coach,format"><span class="j-num">4</span><span class="j-text"><b>Асуух</b><small>Багшаас асуух</small></span></a></li>
+                <li><a href="faq.html"><span class="j-num">5</span><span class="j-text"><b>Тусламж</b><small>Түгээмэл асуулт</small></span></a></li>
+            </ol>
+        </nav>
+
+        <header class="page-head">
+            <p class="coach-eyebrow">БАГШ, COACH</p>
+            <h1 class="page-title">Танд аль хэлбэр тохирох вэ?</h1>
+            <p class="coach-intro">Хувийн эсвэл бүлгийн хичээл үү? Ялгааг нь хараад, өөрт тохирохыг нь сонгоорой.</p>
+        </header>
+
+        <section class="card">
+            <h2>Ялгаа нь юу вэ?</h2>
+            <div class="table-wrap">
+                <table class="data-table compare-table">
+                    <thead>
+                        <tr>
+                            <th scope="col"><span class="visually-hidden">Шалгуур</span></th>
+                            <th scope="col">Хувийн хичээл</th>
+                            <th scope="col">Бүлгийн хичээл</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Багшийн анхаарал</th>
+                            <td>Зөвхөн танд</td>
+                            <td>Хэд хэдэн сурагчид хуваагдана</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Дадлагын түнш</th>
+                            <td>Багш</td>
+                            <td>Бүлгийн сурагчид</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Хэнд тохирох вэ</th>
+                            <td>Сул талаа засах, тэмцээнд бэлдэх</td>
+                            <td>Шинээр сурч буй, хамт олонтой хичээллэх дуртай</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="vs-options">
+            <article class="option">
+                <img src="images/private.svg" alt="Багш нэг сурагчтай хичээллэж байгаа дүрс" width="112" height="112">
+                <h2>Хувийн хичээл</h2>
+                <p>Багш зөвхөн танд анхаарч, тоглолтын тань сул талыг тусгайлан засна. Хурдан ахихыг хүсвэл тохиромжтой.</p>
+                <button class="btn btn-primary vote-btn" type="button" data-side="left">Хувийн хичээлийг сонгох</button>
+            </article>
+
+            <article class="option">
+                <img src="images/group.svg" alt="Багш хэд хэдэн сурагчтай хичээллэж байгаа дүрс" width="112" height="112">
+                <h2>Бүлгийн хичээл</h2>
+                <p>Хэд хэдэн сурагч хамтдаа хичээллэж, хоорондоо тоглон дадлага хийнэ. Найз нөхөдтэй, хөгжилтэй орчин.</p>
+                <button class="btn btn-primary vote-btn" type="button" data-side="right">Бүлгийн хичээлийг сонгох</button>
+            </article>
+        </section>
+
+        <section class="card vs-result" aria-label="Сонголтын харьцаа">
+            <div class="vs-bar">
+                <div id="left" class="bar">
+                    <span class="bar-name">Хувийн</span>
+                    <span class="bar-value"><b id="left-count">0</b> санал · <b id="left-percent">50</b>%</span>
+                </div>
+                <div id="right" class="bar">
+                    <span class="bar-name">Бүлгийн</span>
+                    <span class="bar-value"><b id="right-count">0</b> санал · <b id="right-percent">50</b>%</span>
+                </div>
+                <div id="vs" aria-hidden="true">VS</div>
+            </div>
+
+            <div class="vs-footer">
+                <p aria-live="polite">Нийт санал: <b id="total">0</b></p>
+                <button id="reset-btn" class="btn btn-ghost" type="button">Дахин эхлүүлэх</button>
+            </div>
+
+            <p class="muted">
+                Энэ бол хуудасны түр төлөв. Хуудсыг дахин ачаалахад тоо арилна.
+                Олон хэрэглэгчийн бодит санал асуулгын систем биш.
+            </p>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js" data-base="../"></script>
+    <script src="js/journey.js"></script>
+    <script src="js/tools.js"></script>
+    <script src="js/lesson-format.js"></script>
+
+</body>
+</html>
